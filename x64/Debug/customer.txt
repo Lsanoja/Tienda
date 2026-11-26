@@ -1,0 +1,102 @@
+TechNova Solutions,John Carter,6015551023,39211,john.carter@technova.com
+BluePeak Logistics,Sarah Mitchell,6015551045,39056,sarah.mitchell@bluepeak.com
+Quantum Retail,David Johnson,6015551078,39202,david.johnson@quantumretail.com
+Sunrise Bakery,Emily Davis,6015551099,39110,emily.davis@sunrisebakery.com
+Delta Security Group,Michael Brown,6015551101,39212,michael.brown@deltasecurity.com
+Skyline Media,Ashley Wilson,6015551123,39042,ashley.wilson@skylinemedia.com
+GreenLeaf Farms,Daniel Moore,6015551145,39206,daniel.moore@greenleaf.com
+Pioneer Electronics,Jessica Taylor,6015551167,39157,jessica.taylor@pioneerel.com
+RiverStone Builders,Christopher Anderson,6015551189,39208,chris.anderson@riverstone.com
+Velocity Fitness,Amanda Thomas,6015551200,39047,amanda.thomas@velocityfit.com
+Titan Auto Repair,Joshua Jackson,6015551211,39204,josh.jackson@titanauto.com
+Elite Medical Supply,Megan White,6015551222,39209,megan.white@elitemed.com
+Southern Hospitality,Andrew Harris,6015551233,39073,andrew.harris@southernhospitality.com
+BrightFuture Learning,Olivia Martin,6015551244,39213,olivia.martin@brightfuture.com
+CoreData Analytics,Matthew Thompson,6015551255,39180,matt.thompson@coredata.com
+Infinite Tech Labs,Sophia Garcia,6015551266,39201,sophia.garcia@infinitetech.com
+Golden State Imports,James Martinez,6015551277,39216,james.martinez@goldenimports.com
+UrbanStyle Apparel,Isabella Robinson,6015551288,39046,isabella.robinson@urbanstyle.com
+NextWave Software,Ethan Clark,6015551299,39174,ethan.clark@nextwave.com
+Crescent Foods,Mia Rodriguez,6015551300,39218,mia.rodriguez@crescentfoods.com
+Apex Financial Group,Alexander Lewis,6015551311,39044,alex.lewis@apexfinancial.com
+Red Oak Furniture,Charlotte Lee,6015551322,39272,charlotte.lee@redoak.com
+Summit Engineering,Benjamin Walker,6015551333,39154,ben.walker@summiteng.com
+Prime Delivery Services,Abigail Hall,6015551344,39232,abigail.hall@primedelivery.com
+Fusion Energy Systems,Jacob Allen,6015551355,39170,jacob.allen@fusionenergy.com
+Crystal Cleaners,Evelyn Young,6015551366,39211,evelyn.young@crystalcleaners.com
+Falcon Security,William Hernandez,6015551377,39058,william.hernandez@falconsecurity.com
+NorthStar Marketing,Harper King,6015551388,39202,harper.king@northstar.com
+Visionary Studios,Elijah Wright,6015551399,39203,elijah.wright@visionary.com
+RapidFix Plumbing,Amelia Lopez,6015551400,39157,amelia.lopez@rapidfix.com
+SilverLine Tech,Lucas Hill,6015551411,39204,lucas.hill@silverline.com
+Dynamic Fitness Club,Ella Scott,6015551422,39056,ella.scott@dynamicfit.com
+Evergreen Landscaping,Mason Green,6015551433,39206,mason.green@evergreen.com
+Precision Accounting,Avery Adams,6015551444,39208,avery.adams@precisionacc.com
+BlueWave Shipping,Logan Baker,6015551455,39047,logan.baker@bluewave.com
+Harmony Music Store,Scarlett Nelson,6015551466,39209,scarlett.nelson@harmonymusic.com
+BrightPath Consulting,Henry Carter,6015551477,39110,henry.carter@brightpath.com
+Pinnacle Insurance,Grace Mitchell,6015551488,39212,grace.mitchell@pinnacleins.com
+Metro Food Market,Samuel Perez,6015551499,39042,samuel.perez@metrofood.com
+Infinity Gaming,Lily Roberts,6015551500,39213,lily.roberts@infinitygaming.com
+Delta Construction,Jack Turner,6015551511,39216,jack.turner@deltaconstruction.com
+Urban Coffee House,Chloe Phillips,6015551522,39044,chloe.phillips@urbancoffee.com
+Vision Tech Group,Sebastian Campbell,6015551533,39174,sebastian.campbell@visiontech.com
+Southern Auto Sales,Victoria Parker,6015551544,39218,victoria.parker@southernauto.com
+Atlas Logistics,Daniel Evans,6015551555,39201,daniel.evans@atlaslogistics.com
+Creative Minds Studio,Hannah Edwards,6015551566,39232,hannah.edwards@creativeminds.com
+NextGen Robotics,Joseph Collins,6015551577,39154,joseph.collins@nextgenrobotics.com
+Crown Legal Services,Nora Stewart,6015551588,39073,nora.stewart@crownlegal.com
+Peak Performance Gym,Wyatt Sanchez,6015551599,39272,wyatt.sanchez@peakgym.com
+Elite Fashion House,Zoey Morris,6015551600,39211,zoey.morris@elitefashion.com
+Orbit Travel Agency,Levi Rogers,6015551611,39202,levi.rogers@orbittravel.com
+SafeHome Security,Aubrey Reed,6015551622,39058,aubrey.reed@safehome.com
+FutureNet Systems,Julian Cook,6015551633,39203,julian.cook@futurenet.com
+Modern Living Design,Penelope Morgan,6015551644,39204,penelope.morgan@modernliving.com
+Alpha Medical Center,David Bell,6015551655,39157,david.bell@alphamedical.com
+Everest Supply Co.,Layla Murphy,6015551666,39206,layla.murphy@everestsupply.com
+Titan Construction,Isaac Bailey,6015551677,39047,isaac.bailey@titanbuild.com
+Nova Software Labs,Riley Rivera,6015551688,39208,riley.rivera@novasoftware.com
+Blue Horizon Realty,Lincoln Cooper,6015551699,39209,lincoln.cooper@bluehorizon.com
+Prime Fitness Center,Eleanor Richardson,6015551700,39180,eleanor.richardson@primefitness.com
+Summit Tech Group,Hudson Cox,6015551711,39212,hudson.cox@summittech.com
+Fresh Market Foods,Natalie Howard,6015551722,39042,natalie.howard@freshmarket.com
+Velocity Transport,Ezra Ward,6015551733,39213,ezra.ward@velocitytransport.com
+Golden Bridge Finance,Savannah Torres,6015551744,39216,savannah.torres@goldenbridge.com
+Cedar Woodworks,Leo Peterson,6015551755,39044,leo.peterson@cedarwood.com
+NextLevel Gaming,Aurora Gray,6015551766,39170,aurora.gray@nextlevelgaming.com
+SmartHome Electronics,Anthony Ramirez,6015551777,39218,anthony.ramirez@smarthome.com
+Urban Fitness Club,Brooklyn James,6015551788,39201,brooklyn.james@urbanfitness.com
+Elite Travel Services,Thomas Watson,6015551799,39232,thomas.watson@elitetravel.com
+Pioneer Energy,Skylar Brooks,6015551800,39154,skylar.brooks@pioneerenergy.com
+River City Plumbing,Andrew Kelly,6015551811,39073,andrew.kelly@rivercity.com
+Vision Media Group,Claire Sanders,6015551822,39272,claire.sanders@visionmedia.com
+Summit Financial,Joshua Price,6015551833,39211,joshua.price@summitfinancial.com
+Green Valley Farms,Aaliyah Bennett,6015551844,39056,aaliyah.bennett@greenvalley.com
+Digital Edge Solutions,Nathan Wood,6015551855,39202,nathan.wood@digitaledge.com
+Blue River Shipping,Lucy Barnes,6015551866,39203,lucy.barnes@blueriver.com
+Core Fitness Studio,Christian Ross,6015551877,39204,christian.ross@corefitness.com
+Modern Auto Works,Stella Henderson,6015551888,39157,stella.henderson@modernauto.com
+Infinite Learning Center,Aaron Coleman,6015551899,39206,aaron.coleman@infinitelearning.com
+NorthPoint Security,Madelyn Jenkins,6015551900,39047,madelyn.jenkins@northpoint.com
+SilverTech Innovations,Charles Perry,6015551911,39208,charles.perry@silvertech.com
+Urban Style Boutique,Naomi Powell,6015551922,39209,naomi.powell@urbanstyle.com
+BrightSky Airlines,Connor Long,6015551933,39110,connor.long@brightsky.com
+Rapid Solutions LLC,Elena Patterson,6015551944,39212,elena.patterson@rapidsolutions.com
+Dynamic Health Group,Adrian Hughes,6015551955,39042,adrian.hughes@dynamichealth.com
+Sunset Hotels,Caroline Flores,6015551966,39213,caroline.flores@sunsethotels.com
+Falcon Transport,Jonathan Washington,6015551977,39216,jonathan.washington@falcontransport.com
+Crystal Waters Spa,Genesis Butler,6015551988,39044,genesis.butler@crystalwaters.com
+Prime Digital Agency,Jeremiah Simmons,6015551999,39174,jeremiah.simmons@primedigital.com
+Apex Robotics,Allison Foster,6015552000,39218,allison.foster@apexrobotics.com
+Evergreen Builders,Cameron Gonzales,6015552011,39201,cameron.gonzales@evergreenbuilders.com
+Titan Media House,Samantha Bryant,6015552022,39232,samantha.bryant@titanmedia.com
+Blue Ocean Imports,Robert Alexander,6015552033,39154,robert.alexander@blueocean.com
+Metro Design Studio,Paisley Russell,6015552044,39073,paisley.russell@metrodesign.com
+Fusion Auto Group,Jordan Griffin,6015552055,39272,jordan.griffin@fusionauto.com
+NorthStar Foods,Bella Diaz,6015552066,39211,bella.diaz@northstarfoods.com
+Smart Future Labs,Jose Hayes,6015552077,39056,jose.hayes@smartfuture.com
+Velocity Gaming,Ariana Myers,6015552088,39202,ariana.myers@velocitygaming.com
+Summit Coffee Roasters,Kevin Ford,6015552099,39203,kevin.ford@summitcoffee.com
+Elite Property Group,Valentina Hamilton,6015552100,39204,valentina.hamilton@eliteproperty.com
+Quantum Data Systems,Brandon Graham,6015552111,39157,brandon.graham@quantumdata.com
+Urban Logistics,Sophie Sullivan,6015552122,39206,sophie.sullivan@urbanlogistics.comSummit Coffee Roasters,Kevin Ford,6015552099,39203,kevin.ford@summitcoffee.com

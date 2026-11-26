@@ -1,0 +1,101 @@
+EMPLOYEE_ID,FNAME,LNAME,EMAIL,PERSONAL_EMAIL,EMPLOYEE_PHONE,ADDRESS,SSN,ROLE,SALARY,HIRE_DATE
+1,Randi,Goodnow,randi.goodnow@tiendacorporativa.com,rgoodnow0@cloudflare.com,358-794-0456,0 Moulton Terrace,384-25-5080,Manager,5443,10/5/2025
+2,Conrade,Boliver,conrade.boliver@tiendacorporativa.com,cboliver1@cbc.ca,420-692-9285,960 Melrose Terrace,735-02-5863,Sales Associate,2566,4/12/2026
+3,Mignon,Gayter,mignon.gayter@tiendacorporativa.com,mgayter2@google.com.br,953-133-8905,1501 Graedel Alley,633-27-4738,Sales Associate,2332,11/30/2025
+4,Humfrey,Tefft,humfrey.tefft@tiendacorporativa.com,htefft3@princeton.edu,512-183-5202,2 Hagan Lane,298-92-2012,IT Support,3978,6/28/2025
+5,Guillaume,Boutcher,guillaume.boutcher@tiendacorporativa.com,gboutcher4@ox.ac.uk,848-117-8244,5 Dottie Park,235-95-8987,Manager,5057,1/16/2026
+6,Dwight,Beatens,dwight.beatens@tiendacorporativa.com,dbeatens5@shutterfly.com,129-769-8080,4 Milwaukee Drive,488-49-4640,Cashier,3156,8/23/2025
+7,Rem,Stronough,rem.stronough@tiendacorporativa.com,rstronough6@wunderground.com,810-496-9317,8531 Texas Center,386-53-8324,IT Support,4228,7/11/2025
+8,Noby,Simes,noby.simes@tiendacorporativa.com,nsimes7@nydailynews.com,615-722-2608,3575 High Crossing Alley,797-74-8376,Cashier,2168,12/1/2025
+9,Lacie,Broadberry,lacie.broadberry@tiendacorporativa.com,lbroadberry8@ucoz.ru,766-636-9383,9695 Vera Crossing,381-59-7636,Manager,5491,2/25/2026
+10,Sileas,Presnall,sileas.presnall@tiendacorporativa.com,spresnall9@wordpress.org,477-291-6424,8187 Pine View Junction,141-43-9730,IT Support,3723,3/21/2026
+11,Bethena,Goozee,bethena.goozee@tiendacorporativa.com,bgoozeea@netlog.com,977-642-7042,460 Hooker Pass,791-66-4401,Cashier,2527,1/27/2026
+12,Thurstan,Suggate,thurstan.suggate@tiendacorporativa.com,tsuggateb@marriott.com,535-685-7205,95256 Sunbrook Way,839-81-8662,Manager,5002,4/11/2026
+13,Tracey,Gleadle,tracey.gleadle@tiendacorporativa.com,tgleadlec@amazon.com,593-322-9945,14888 Nova Terrace,337-72-9973,Sales Associate,2942,7/18/2025
+14,Anita,Andrzejowski,anita.andrzejowski@tiendacorporativa.com,aandrzejowskid@cdc.gov,593-197-2118,41938 Amoth Hill,837-34-0516,Sales Associate,3019,8/6/2025
+15,Alisa,Norrey,alisa.norrey@tiendacorporativa.com,anorreye@myspace.com,949-272-8983,6 Sachs Trail,758-49-7662,Manager,5226,7/24/2025
+16,Udall,Shackesby,udall.shackesby@tiendacorporativa.com,ushackesbyf@bloglovin.com,917-571-1404,21 Lukken Hill,414-18-7761,Sales Associate,2912,5/11/2026
+17,Aldric,Dymick,aldric.dymick@tiendacorporativa.com,adymickg@cornell.edu,843-438-0112,51 Holy Cross Road,796-24-0531,Manager,5266,11/14/2025
+18,Nikolaus,Alsford,nikolaus.alsford@tiendacorporativa.com,nalsfordh@hubpages.com,583-733-0395,67064 High Crossing Place,469-12-5226,Cashier,2758,6/15/2025
+19,Penelopa,Mateescu,penelopa.mateescu@tiendacorporativa.com,pmateescui@rakuten.co.jp,817-159-7811,88 5th Plaza,692-18-6383,IT Support,4130,3/1/2026
+20,Valida,Stoacley,valida.stoacley@tiendacorporativa.com,vstoacleyj@eventbrite.com,666-910-9589,57 Rigney Crossing,749-14-2554,Sales Associate,2600,7/13/2025
+21,Gregor,Borsnall,gregor.borsnall@tiendacorporativa.com,gborsnallk@goo.ne.jp,790-692-7596,60 Sherman Drive,423-80-2931,Cashier,2508,10/28/2025
+22,Blair,Januszkiewicz,blair.januszkiewicz@tiendacorporativa.com,bjanuszkiewiczl@nsw.gov.au,146-192-8519,11781 Cottonwood Alley,653-39-4311,IT Support,3990,11/3/2025
+23,Towny,Bront,towny.bront@tiendacorporativa.com,tbrontm@miibeian.gov.cn,437-129-5844,4287 Stuart Point,433-38-7804,Cashier,3167,7/30/2025
+24,Roxanne,Ladd,roxanne.ladd@tiendacorporativa.com,rladdn@jimdo.com,211-905-6654,0640 Karstens Court,479-45-6982,Cashier,2433,1/28/2026
+25,Angelique,Casey,angelique.casey@tiendacorporativa.com,acaseyo@cmu.edu,533-261-7032,3 Crowley Park,118-75-4051,Sales Associate,2045,7/16/2025
+26,Cammy,Pirdy,cammy.pirdy@tiendacorporativa.com,cpirdyp@exblog.jp,832-861-3625,5840 Independence Trail,842-24-5403,Manager,4716,2/3/2026
+27,Marsha,Taylorson,marsha.taylorson@tiendacorporativa.com,mtaylorsonq@nih.gov,420-641-3444,2 4th Junction,789-80-3927,IT Support,3562,6/29/2025
+28,Nellie,Cresswell,nellie.cresswell@tiendacorporativa.com,ncresswellr@twitter.com,892-327-6244,69 Birchwood Lane,311-58-6982,Sales Associate,2417,12/10/2025
+29,Izaak,Foye,izaak.foye@tiendacorporativa.com,ifoyes@nasa.gov,446-288-2336,9 Forest Run Trail,285-88-5237,IT Support,4333,2/23/2026
+30,James,Coye,james.coye@tiendacorporativa.com,jcoyet@bbc.co.uk,597-324-9098,89099 Goodland Drive,640-67-9436,Sales Associate,2118,10/9/2025
+31,Benedetto,Trotman,benedetto.trotman@tiendacorporativa.com,btrotmanu@bbb.org,704-769-8723,8053 Becker Plaza,668-98-9200,Manager,5888,11/12/2025
+32,Sebastiano,Besnard,sebastiano.besnard@tiendacorporativa.com,sbesnardv@ihg.com,696-406-6315,837 Hoffman Terrace,669-88-6100,Cashier,2019,11/26/2025
+33,Rudie,Oxberry,rudie.oxberry@tiendacorporativa.com,roxberryw@pagesperso-orange.fr,855-920-9822,0 Express Street,733-04-3276,Sales Associate,2898,1/7/2026
+34,Heindrick,Stollsteimer,heindrick.stollsteimer@tiendacorporativa.com,hstollsteimerx@pagesperso-orange.fr,459-289-5552,62 Prairieview Street,108-81-3368,Cashier,2199,8/4/2025
+35,Kenyon,Bateson,kenyon.bateson@tiendacorporativa.com,kbatesony@chronoengine.com,829-738-7268,457 North Hill,491-91-6473,IT Support,3525,6/14/2025
+36,Eadmund,Evensden,eadmund.evensden@tiendacorporativa.com,eevensdenz@nsw.gov.au,136-534-0261,5731 Talisman Circle,569-11-3613,Cashier,2066,5/6/2026
+37,Ellyn,Dowsing,ellyn.dowsing@tiendacorporativa.com,edowsing10@hud.gov,698-308-3022,06336 Del Mar Road,145-95-0698,Manager,5821,9/14/2025
+38,Merrili,Grundy,merrili.grundy@tiendacorporativa.com,mgrundy11@nsw.gov.au,611-627-1443,4 John Wall Place,124-92-1532,IT Support,3720,1/7/2026
+39,Cristabel,Vickar,cristabel.vickar@tiendacorporativa.com,cvickar12@dyndns.org,166-515-2820,11351 Dryden Point,798-50-6956,IT Support,3648,11/30/2025
+40,Joelie,Borg-Bartolo,joelie.borg-bartolo@tiendacorporativa.com,jborgbartolo13@tamu.edu,737-808-7343,8 Bobwhite Point,867-04-4638,Cashier,2885,12/17/2025
+41,Yvon,Walley,yvon.walley@tiendacorporativa.com,ywalley14@sina.com.cn,839-590-6642,1811 Monument Park,691-45-9561,IT Support,4483,2/4/2026
+42,Avrit,Lenahan,avrit.lenahan@tiendacorporativa.com,alenahan15@studiopress.com,138-741-5049,5 Stuart Plaza,215-63-2200,Sales Associate,2459,9/22/2025
+43,Kenton,Roloff,kenton.roloff@tiendacorporativa.com,kroloff16@google.ca,463-161-1048,2 Corry Trail,349-79-8853,Cashier,2737,1/15/2026
+44,Wood,Pillans,wood.pillans@tiendacorporativa.com,wpillans17@omniture.com,432-414-7271,0 Merry Hill,517-36-7813,Cashier,2958,5/31/2025
+45,Walker,Pidler,walker.pidler@tiendacorporativa.com,wpidler18@columbia.edu,915-262-6934,70454 Harper Trail,173-74-7362,IT Support,4361,12/20/2025
+46,Angel,Ewings,angel.ewings@tiendacorporativa.com,aewings19@twitpic.com,721-977-8268,53 Mockingbird Parkway,547-64-1806,IT Support,3873,12/22/2025
+47,Garnette,Regenhardt,garnette.regenhardt@tiendacorporativa.com,gregenhardt1a@tripadvisor.com,217-734-9543,2 Cody Place,188-93-8019,Sales Associate,2887,12/7/2025
+48,Shelli,Spinage,shelli.spinage@tiendacorporativa.com,sspinage1b@dailymail.co.uk,954-316-8681,5188 Pepper Wood Court,368-57-5847,IT Support,4343,5/17/2026
+49,Bondy,Stoll,bondy.stoll@tiendacorporativa.com,bstoll1c@skyrock.com,467-178-6557,488 Arapahoe Court,450-18-6110,Manager,5072,6/18/2025
+50,Tyrus,Siveyer,tyrus.siveyer@tiendacorporativa.com,tsiveyer1d@chronoengine.com,118-161-2978,55 Brickson Park Avenue,175-13-5829,Cashier,2944,9/28/2025
+51,Jodee,Fawlks,jodee.fawlks@tiendacorporativa.com,jfawlks1e@springer.com,727-464-1266,9499 Utah Street,396-27-9323,Sales Associate,3036,4/22/2026
+52,Hadrian,Renowden,hadrian.renowden@tiendacorporativa.com,hrenowden1f@istockphoto.com,705-898-1207,056 Melvin Alley,596-59-5089,Sales Associate,2840,2/20/2026
+53,Yolanthe,Taffurelli,yolanthe.taffurelli@tiendacorporativa.com,ytaffurelli1g@cnet.com,168-413-5648,71885 Carioca Hill,578-03-6850,Manager,4578,8/15/2025
+54,Arnuad,Guntrip,arnuad.guntrip@tiendacorporativa.com,aguntrip1h@latimes.com,587-823-9214,23903 Sommers Drive,301-97-5284,Sales Associate,2609,8/11/2025
+55,Halsey,Jewson,halsey.jewson@tiendacorporativa.com,hjewson1i@youtube.com,415-953-0952,8855 Cherokee Drive,561-41-3225,IT Support,3691,5/12/2026
+56,Brietta,Pyrke,brietta.pyrke@tiendacorporativa.com,bpyrke1j@nhs.uk,258-284-1127,5740 Briar Crest Parkway,622-53-1546,Manager,5269,3/29/2026
+57,Pauletta,Adamini,pauletta.adamini@tiendacorporativa.com,padamini1k@who.int,734-976-4194,0082 Meadow Valley Circle,320-34-7833,Cashier,2856,9/30/2025
+58,Morton,Handforth,morton.handforth@tiendacorporativa.com,mhandforth1l@cdc.gov,132-524-3613,092 Forest Place,768-89-8056,Sales Associate,2879,5/27/2025
+59,Harli,Mitrikhin,harli.mitrikhin@tiendacorporativa.com,hmitrikhin1m@dion.ne.jp,326-121-6738,0 Bluestem Alley,732-33-8457,Cashier,2693,12/27/2025
+60,Dew,Chave,dew.chave@tiendacorporativa.com,dchave1n@yolasite.com,306-276-3406,190 Manufacturers Place,118-79-9336,Cashier,2640,9/11/2025
+61,Web,Howgill,web.howgill@tiendacorporativa.com,whowgill1o@cloudflare.com,174-471-0909,9 Karstens Avenue,204-45-2524,Sales Associate,2577,3/2/2026
+62,Jerrold,Gisbourn,jerrold.gisbourn@tiendacorporativa.com,jgisbourn1p@dropbox.com,696-203-5427,931 Comanche Plaza,161-60-6457,Cashier,3156,6/21/2025
+63,Ashlie,Constance,ashlie.constance@tiendacorporativa.com,aconstance1q@wp.com,102-582-1519,720 Linden Park,799-66-0531,Cashier,2259,11/1/2025
+64,Andrus,Catmull,andrus.catmull@tiendacorporativa.com,acatmull1r@canalblog.com,902-384-9530,8 Talmadge Way,593-18-1386,IT Support,3634,1/16/2026
+65,Stormi,Dodgshun,stormi.dodgshun@tiendacorporativa.com,sdodgshun1s@xrea.com,303-348-0602,71 Aberg Junction,114-75-0743,Manager,4877,9/11/2025
+66,Deloria,Osgood,deloria.osgood@tiendacorporativa.com,dosgood1t@un.org,948-789-9307,73 Weeping Birch Crossing,846-34-6365,Cashier,2180,9/15/2025
+67,Nikolas,Kinsman,nikolas.kinsman@tiendacorporativa.com,nkinsman1u@storify.com,424-962-0836,14 Farmco Center,446-70-6907,Cashier,2003,7/6/2025
+68,Anica,Wickendon,anica.wickendon@tiendacorporativa.com,awickendon1v@i2i.jp,543-365-5979,8 Sheridan Parkway,742-63-0908,Manager,5428,11/23/2025
+69,Muriel,MacLleese,muriel.maclleese@tiendacorporativa.com,mmaclleese1w@ehow.com,884-544-5357,6 Artisan Parkway,750-64-1241,Cashier,2884,12/2/2025
+70,Roby,Rathe,roby.rathe@tiendacorporativa.com,rrathe1x@plala.or.jp,147-683-5626,53 Fairview Drive,488-92-7991,IT Support,3760,6/23/2025
+71,Dario,Veque,dario.veque@tiendacorporativa.com,dveque1y@reference.com,851-798-2635,17 Manufacturers Hill,415-50-1380,Cashier,3058,4/26/2026
+72,Rowney,Malan,rowney.malan@tiendacorporativa.com,rmalan1z@scientificamerican.com,154-205-8002,9890 Cottonwood Crossing,192-90-1934,Sales Associate,2742,3/19/2026
+73,Cindra,Crudge,cindra.crudge@tiendacorporativa.com,ccrudge20@disqus.com,110-392-4347,4426 Westend Plaza,650-94-4402,IT Support,4377,3/19/2026
+74,Kristofer,Samarth,kristofer.samarth@tiendacorporativa.com,ksamarth21@dailymotion.com,105-250-5244,17 Waxwing Alley,759-26-3843,IT Support,3509,10/8/2025
+75,Gawen,Stang-Gjertsen,gawen.stang-gjertsen@tiendacorporativa.com,gstanggjertsen22@netscape.com,798-883-9484,0487 Linden Trail,629-96-3046,Manager,4781,7/29/2025
+76,Phyllis,Skain,phyllis.skain@tiendacorporativa.com,pskain23@redcross.org,978-553-7382,8604 Pankratz Pass,657-21-4168,Cashier,2370,12/22/2025
+77,Lawry,O'Looney,lawry.o'looney@tiendacorporativa.com,lolooney24@dailymail.co.uk,808-649-3181,116 Sugar Hill,851-72-1916,Cashier,2111,1/17/2026
+78,Mic,Kippin,mic.kippin@tiendacorporativa.com,mkippin25@fotki.com,149-628-0108,49068 Stoughton Center,479-17-2485,IT Support,4192,8/5/2025
+79,Joleen,Mannie,joleen.mannie@tiendacorporativa.com,jmannie26@spotify.com,120-554-2794,93 Oriole Court,464-38-5815,Sales Associate,2270,3/23/2026
+80,Alonso,Rumsey,alonso.rumsey@tiendacorporativa.com,arumsey27@macromedia.com,273-911-3504,0 Katie Plaza,518-63-9303,Manager,4567,4/26/2026
+81,Aime,Pegler,aime.pegler@tiendacorporativa.com,apegler28@yahoo.com,668-918-7509,52417 Cordelia Road,447-66-1674,Cashier,2395,7/13/2025
+82,Rooney,Buttle,rooney.buttle@tiendacorporativa.com,rbuttle29@hexun.com,419-296-9956,07806 New Castle Park,613-03-9465,Manager,5411,10/27/2025
+83,Sanford,Clayden,sanford.clayden@tiendacorporativa.com,sclayden2a@mysql.com,243-362-4364,2 Bay Avenue,231-15-8075,Cashier,2323,11/23/2025
+84,Enriqueta,Kubu,enriqueta.kubu@tiendacorporativa.com,ekubu2b@tripod.com,519-913-6285,88060 Montana Street,697-60-9245,IT Support,4449,4/2/2026
+85,Lanae,Buttery,lanae.buttery@tiendacorporativa.com,lbuttery2c@jigsy.com,885-841-4901,1 Grim Way,171-84-3903,Sales Associate,2207,7/19/2025
+86,Flori,Paskell,flori.paskell@tiendacorporativa.com,fpaskell2d@nsw.gov.au,487-424-6677,6 Northport Trail,836-32-5329,Sales Associate,2471,10/6/2025
+87,Hayley,Jahnig,hayley.jahnig@tiendacorporativa.com,hjahnig2e@skyrock.com,664-581-6610,15568 6th Avenue,841-44-2947,IT Support,3579,7/16/2025
+88,Fraser,Phillput,fraser.phillput@tiendacorporativa.com,fphillput2f@google.co.uk,818-273-5426,8312 1st Road,792-03-8110,Cashier,2073,10/9/2025
+89,Germain,O'Heyne,germain.o'heyne@tiendacorporativa.com,goheyne2g@nsw.gov.au,559-310-7760,6 Fieldstone Alley,308-27-8452,Manager,5249,5/5/2026
+90,Kyla,Dorie,kyla.dorie@tiendacorporativa.com,kdorie2h@boston.com,232-858-4604,32464 Clarendon Center,628-02-3861,Sales Associate,3165,2/11/2026
+91,Dusty,Attwell,dusty.attwell@tiendacorporativa.com,dattwell2i@wunderground.com,578-140-9841,9 Namekagon Pass,636-05-4075,Sales Associate,2770,1/24/2026
+92,Westbrooke,Bonnette,westbrooke.bonnette@tiendacorporativa.com,wbonnette2j@rambler.ru,876-409-7591,5105 Stephen Lane,380-51-3843,IT Support,4339,7/28/2025
+93,Adella,Romaint,adella.romaint@tiendacorporativa.com,aromaint2k@plala.or.jp,958-398-6473,638 Morningstar Road,223-01-9078,Sales Associate,3120,10/6/2025
+94,Anabella,Croux,anabella.croux@tiendacorporativa.com,acroux2l@reverbnation.com,776-320-4464,86 Manitowish Street,242-70-7926,Sales Associate,2239,10/6/2025
+95,Ramsey,Feavyour,ramsey.feavyour@tiendacorporativa.com,rfeavyour2m@go.com,486-117-8398,506 Stoughton Place,187-48-6362,Manager,5080,9/14/2025
+96,Kanya,De Coursey,kanya.de coursey@tiendacorporativa.com,kdecoursey2n@earthlink.net,487-940-8941,7 Leroy Street,311-86-6679,IT Support,3767,2/15/2026
+97,Estel,Tydd,estel.tydd@tiendacorporativa.com,etydd2o@bravesites.com,791-662-7945,8996 Green Ridge Lane,116-70-8889,Manager,5760,10/12/2025
+98,Ellie,Redfield,ellie.redfield@tiendacorporativa.com,eredfield2p@rambler.ru,540-656-8366,27 Daystar Circle,528-80-8565,IT Support,3629,12/7/2025
+99,Cass,Malcher,cass.malcher@tiendacorporativa.com,cmalcher2q@mayoclinic.com,758-831-7377,3 High Crossing Alley,527-21-4590,Sales Associate,3190,5/16/2026
+100,Donnell,Meriton,donnell.meriton@tiendacorporativa.com,dmeriton2r@census.gov,540-782-4755,765 Lawn Hill,447-95-1601,Cashier,2434,1/21/2026

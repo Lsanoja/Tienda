@@ -1,0 +1,1001 @@
+ORDER_ID,ORDER_DATE,CUSTOMER_ID,EMPLOYEE_ID,STORE_ID,PAYMENT_METHOD,ORDERSTATES,AMOUNT
+1,10/20/2025,322,18,8,Tarjeta de Débito,Pendiente,0
+2,7/18/2025,207,45,2,Tarjeta de Débito,Completado,0
+3,1/21/2026,691,69,7,Transferencia,Completado,0
+4,5/26/2025,340,42,8,Transferencia,Completado,0
+5,1/13/2026,664,96,6,Tarjeta de Crédito,Pendiente,0
+6,7/17/2025,797,55,8,Cheque,Pendiente,0
+7,8/4/2025,650,88,7,Transferencia,Pendiente,0
+8,7/4/2025,394,9,7,Tarjeta de Crédito,Pendiente,0
+9,12/15/2025,806,7,8,Cheque,Cancelado,0
+10,9/22/2025,917,37,4,Efectivo,Pendiente,0
+11,5/14/2026,909,56,8,Tarjeta de Débito,Completado,0
+12,7/25/2025,329,26,8,Cheque,Cancelado,0
+13,2/10/2026,531,5,6,Tarjeta de Débito,Completado,0
+14,3/29/2026,984,37,2,Efectivo,Completado,0
+15,9/9/2025,945,38,3,Transferencia,Completado,0
+16,1/22/2026,87,65,9,Cheque,Pendiente,0
+17,5/14/2026,235,88,3,Cheque,Completado,0
+18,10/30/2025,645,55,2,Transferencia,Completado,0
+19,4/21/2026,58,6,6,Transferencia,Cancelado,0
+20,4/30/2026,832,91,5,Transferencia,Completado,0
+21,1/3/2026,52,63,3,Tarjeta de Crédito,Pendiente,0
+22,10/2/2025,487,35,7,Tarjeta de Débito,Pendiente,0
+23,3/25/2026,478,44,7,Efectivo,Cancelado,0
+24,5/10/2026,544,46,10,Tarjeta de Débito,Cancelado,0
+25,6/20/2025,446,71,7,Tarjeta de Débito,Completado,0
+26,9/25/2025,627,46,10,Tarjeta de Débito,Cancelado,0
+27,1/18/2026,22,94,1,Transferencia,Cancelado,0
+28,12/30/2025,337,88,3,Efectivo,Completado,0
+29,1/12/2026,948,7,1,Transferencia,Completado,0
+30,6/14/2025,443,93,1,Efectivo,Pendiente,0
+31,6/1/2025,96,91,9,Tarjeta de Crédito,Pendiente,0
+32,1/12/2026,578,7,9,Transferencia,Pendiente,0
+33,9/28/2025,7,91,1,Tarjeta de Débito,Completado,0
+34,9/23/2025,121,59,3,Transferencia,Cancelado,0
+35,3/27/2026,375,37,3,Cheque,Pendiente,0
+36,8/14/2025,48,95,6,Tarjeta de Débito,Cancelado,0
+37,11/14/2025,760,39,5,Cheque,Completado,0
+38,7/8/2025,324,76,8,Transferencia,Cancelado,0
+39,7/30/2025,388,28,10,Tarjeta de Débito,Pendiente,0
+40,10/7/2025,188,79,8,Tarjeta de Crédito,Completado,0
+41,5/13/2026,641,80,3,Efectivo,Completado,0
+42,11/10/2025,514,2,7,Efectivo,Cancelado,0
+43,7/16/2025,290,4,2,Efectivo,Cancelado,0
+44,2/12/2026,101,29,4,Cheque,Pendiente,0
+45,1/1/2026,24,11,3,Transferencia,Cancelado,0
+46,9/16/2025,724,80,5,Tarjeta de Crédito,Completado,0
+47,8/4/2025,85,32,9,Cheque,Cancelado,0
+48,9/8/2025,955,53,4,Efectivo,Completado,0
+49,5/21/2025,311,59,6,Tarjeta de Crédito,Completado,0
+50,11/27/2025,417,90,2,Cheque,Pendiente,0
+51,6/30/2025,664,78,1,Tarjeta de Crédito,Cancelado,0
+52,4/29/2026,698,51,6,Efectivo,Completado,0
+53,12/24/2025,635,86,7,Efectivo,Completado,0
+54,7/8/2025,43,38,10,Tarjeta de Crédito,Cancelado,0
+55,6/29/2025,287,45,5,Cheque,Cancelado,0
+56,10/5/2025,383,33,8,Tarjeta de Crédito,Completado,0
+57,1/7/2026,111,77,3,Cheque,Cancelado,0
+58,12/21/2025,727,33,10,Tarjeta de Crédito,Pendiente,0
+59,9/24/2025,780,39,3,Efectivo,Cancelado,0
+60,2/13/2026,712,83,10,Tarjeta de Débito,Completado,0
+61,11/20/2025,69,70,7,Efectivo,Completado,0
+62,10/27/2025,356,36,2,Transferencia,Cancelado,0
+63,11/18/2025,552,89,10,Tarjeta de Crédito,Cancelado,0
+64,10/31/2025,553,37,7,Efectivo,Cancelado,0
+65,9/29/2025,160,60,6,Cheque,Cancelado,0
+66,8/28/2025,628,60,5,Cheque,Cancelado,0
+67,7/9/2025,175,49,3,Tarjeta de Crédito,Cancelado,0
+68,3/13/2026,848,66,5,Cheque,Completado,0
+69,10/1/2025,813,79,6,Cheque,Pendiente,0
+70,4/19/2026,808,34,5,Cheque,Completado,0
+71,12/17/2025,779,18,1,Tarjeta de Débito,Pendiente,0
+72,8/6/2025,689,38,10,Cheque,Pendiente,0
+73,11/15/2025,349,47,2,Cheque,Pendiente,0
+74,1/19/2026,708,94,6,Tarjeta de Débito,Completado,0
+75,6/4/2025,593,16,10,Efectivo,Completado,0
+76,12/28/2025,149,9,1,Cheque,Cancelado,0
+77,3/4/2026,599,13,7,Cheque,Cancelado,0
+78,4/1/2026,909,48,8,Efectivo,Pendiente,0
+79,12/22/2025,542,32,3,Transferencia,Cancelado,0
+80,6/10/2025,23,34,10,Cheque,Cancelado,0
+81,8/9/2025,468,99,1,Efectivo,Pendiente,0
+82,8/24/2025,489,35,7,Tarjeta de Débito,Pendiente,0
+83,5/15/2026,998,66,8,Tarjeta de Débito,Cancelado,0
+84,6/27/2025,215,75,7,Transferencia,Cancelado,0
+85,12/11/2025,580,55,4,Tarjeta de Crédito,Completado,0
+86,4/25/2026,128,6,9,Cheque,Cancelado,0
+87,9/23/2025,721,37,3,Tarjeta de Débito,Completado,0
+88,12/3/2025,159,98,6,Tarjeta de Crédito,Pendiente,0
+89,10/14/2025,935,10,9,Tarjeta de Crédito,Pendiente,0
+90,1/13/2026,281,64,1,Transferencia,Pendiente,0
+91,3/9/2026,583,76,10,Tarjeta de Débito,Completado,0
+92,8/5/2025,349,75,10,Transferencia,Cancelado,0
+93,11/8/2025,523,76,7,Tarjeta de Débito,Pendiente,0
+94,8/13/2025,93,38,10,Tarjeta de Crédito,Completado,0
+95,10/4/2025,693,48,6,Tarjeta de Crédito,Pendiente,0
+96,9/13/2025,765,17,10,Tarjeta de Crédito,Completado,0
+97,2/12/2026,210,24,10,Tarjeta de Crédito,Cancelado,0
+98,2/24/2026,531,44,8,Transferencia,Completado,0
+99,7/23/2025,979,16,8,Tarjeta de Débito,Completado,0
+100,3/26/2026,589,62,1,Efectivo,Pendiente,0
+101,8/16/2025,617,63,3,Tarjeta de Crédito,Completado,0
+102,3/24/2026,558,46,2,Transferencia,Cancelado,0
+103,7/4/2025,847,47,1,Transferencia,Cancelado,0
+104,6/14/2025,497,98,6,Tarjeta de Débito,Completado,0
+105,1/18/2026,114,22,8,Tarjeta de Débito,Cancelado,0
+106,1/14/2026,56,52,7,Tarjeta de Débito,Completado,0
+107,10/28/2025,623,22,3,Efectivo,Completado,0
+108,10/20/2025,746,98,7,Tarjeta de Crédito,Completado,0
+109,1/7/2026,448,54,4,Transferencia,Completado,0
+110,9/16/2025,414,82,10,Efectivo,Cancelado,0
+111,12/13/2025,21,61,8,Tarjeta de Crédito,Completado,0
+112,12/28/2025,764,78,6,Cheque,Pendiente,0
+113,8/19/2025,799,2,6,Tarjeta de Débito,Cancelado,0
+114,8/19/2025,100,60,8,Tarjeta de Débito,Pendiente,0
+115,5/21/2025,693,61,9,Efectivo,Pendiente,0
+116,2/27/2026,885,83,2,Tarjeta de Crédito,Pendiente,0
+117,11/27/2025,405,24,10,Tarjeta de Débito,Cancelado,0
+118,1/7/2026,653,76,10,Cheque,Pendiente,0
+119,10/31/2025,744,98,7,Transferencia,Pendiente,0
+120,10/1/2025,15,12,10,Tarjeta de Débito,Completado,0
+121,4/11/2026,481,52,9,Tarjeta de Crédito,Pendiente,0
+122,4/17/2026,655,27,9,Efectivo,Pendiente,0
+123,11/6/2025,700,52,1,Transferencia,Completado,0
+124,1/5/2026,648,72,10,Cheque,Cancelado,0
+125,3/16/2026,162,12,10,Tarjeta de Débito,Cancelado,0
+126,5/27/2025,568,90,3,Tarjeta de Débito,Completado,0
+127,12/3/2025,65,8,5,Tarjeta de Crédito,Pendiente,0
+128,9/16/2025,228,8,6,Efectivo,Cancelado,0
+129,12/14/2025,425,29,2,Transferencia,Cancelado,0
+130,6/29/2025,218,59,5,Tarjeta de Débito,Pendiente,0
+131,6/30/2025,966,73,6,Tarjeta de Débito,Completado,0
+132,7/10/2025,78,43,5,Efectivo,Completado,0
+133,10/14/2025,701,77,10,Tarjeta de Débito,Pendiente,0
+134,12/20/2025,159,52,1,Cheque,Cancelado,0
+135,1/13/2026,942,58,8,Tarjeta de Crédito,Completado,0
+136,12/22/2025,685,70,10,Cheque,Cancelado,0
+137,6/18/2025,857,27,5,Cheque,Completado,0
+138,9/12/2025,979,76,3,Cheque,Completado,0
+139,7/11/2025,454,65,5,Transferencia,Cancelado,0
+140,11/3/2025,824,4,10,Transferencia,Completado,0
+141,3/28/2026,451,70,7,Efectivo,Pendiente,0
+142,3/15/2026,810,91,5,Efectivo,Cancelado,0
+143,7/9/2025,409,9,1,Tarjeta de Crédito,Pendiente,0
+144,6/18/2025,496,78,8,Transferencia,Cancelado,0
+145,6/8/2025,417,96,5,Tarjeta de Débito,Cancelado,0
+146,9/9/2025,84,70,1,Efectivo,Pendiente,0
+147,7/1/2025,523,43,4,Tarjeta de Crédito,Cancelado,0
+148,4/12/2026,335,86,6,Tarjeta de Débito,Pendiente,0
+149,11/19/2025,269,45,2,Tarjeta de Débito,Cancelado,0
+150,11/17/2025,688,63,4,Tarjeta de Crédito,Pendiente,0
+151,3/12/2026,439,59,4,Tarjeta de Débito,Cancelado,0
+152,6/26/2025,641,92,2,Efectivo,Cancelado,0
+153,6/17/2025,626,7,9,Transferencia,Cancelado,0
+154,5/15/2026,69,22,7,Transferencia,Pendiente,0
+155,2/13/2026,238,2,2,Transferencia,Cancelado,0
+156,12/10/2025,661,86,4,Cheque,Pendiente,0
+157,10/30/2025,348,48,7,Efectivo,Cancelado,0
+158,8/16/2025,182,32,5,Efectivo,Pendiente,0
+159,1/7/2026,840,32,9,Transferencia,Pendiente,0
+160,3/18/2026,674,75,7,Tarjeta de Débito,Completado,0
+161,10/3/2025,79,15,4,Cheque,Completado,0
+162,10/7/2025,335,30,10,Tarjeta de Débito,Pendiente,0
+163,1/15/2026,3,27,7,Efectivo,Pendiente,0
+164,6/18/2025,338,12,1,Efectivo,Completado,0
+165,5/26/2025,487,29,7,Tarjeta de Crédito,Cancelado,0
+166,6/21/2025,573,2,4,Tarjeta de Crédito,Pendiente,0
+167,1/20/2026,894,22,8,Efectivo,Pendiente,0
+168,8/14/2025,939,59,10,Transferencia,Cancelado,0
+169,11/17/2025,684,50,3,Transferencia,Pendiente,0
+170,1/1/2026,802,21,8,Tarjeta de Crédito,Completado,0
+171,11/20/2025,673,64,9,Tarjeta de Crédito,Cancelado,0
+172,8/13/2025,280,7,4,Transferencia,Completado,0
+173,11/13/2025,399,5,6,Tarjeta de Crédito,Completado,0
+174,9/12/2025,494,46,8,Efectivo,Cancelado,0
+175,12/8/2025,587,28,2,Cheque,Cancelado,0
+176,1/28/2026,194,86,9,Transferencia,Completado,0
+177,12/27/2025,362,28,1,Cheque,Pendiente,0
+178,2/1/2026,289,65,9,Transferencia,Completado,0
+179,4/16/2026,111,54,7,Tarjeta de Débito,Completado,0
+180,12/9/2025,261,71,4,Transferencia,Pendiente,0
+181,3/23/2026,716,94,8,Tarjeta de Débito,Cancelado,0
+182,8/20/2025,192,44,9,Tarjeta de Débito,Pendiente,0
+183,3/5/2026,755,52,2,Efectivo,Cancelado,0
+184,8/5/2025,400,7,2,Tarjeta de Débito,Completado,0
+185,10/17/2025,536,6,5,Cheque,Pendiente,0
+186,10/6/2025,971,2,10,Tarjeta de Crédito,Pendiente,0
+187,10/13/2025,750,36,6,Transferencia,Cancelado,0
+188,8/11/2025,149,6,3,Efectivo,Completado,0
+189,8/19/2025,811,32,1,Tarjeta de Débito,Pendiente,0
+190,10/31/2025,318,89,5,Tarjeta de Crédito,Pendiente,0
+191,11/13/2025,45,39,4,Tarjeta de Crédito,Completado,0
+192,11/4/2025,265,43,2,Efectivo,Cancelado,0
+193,7/14/2025,137,51,7,Tarjeta de Débito,Completado,0
+194,3/12/2026,488,83,3,Cheque,Completado,0
+195,10/18/2025,462,88,8,Tarjeta de Débito,Cancelado,0
+196,1/21/2026,548,23,10,Transferencia,Completado,0
+197,10/17/2025,894,19,1,Efectivo,Cancelado,0
+198,12/14/2025,405,1,7,Tarjeta de Crédito,Completado,0
+199,6/1/2025,799,59,6,Tarjeta de Débito,Pendiente,0
+200,3/17/2026,699,78,10,Tarjeta de Débito,Pendiente,0
+201,8/11/2025,703,72,3,Efectivo,Completado,0
+202,3/27/2026,132,90,10,Cheque,Pendiente,0
+203,11/22/2025,628,90,4,Transferencia,Completado,0
+204,10/16/2025,332,26,5,Cheque,Pendiente,0
+205,10/18/2025,738,55,3,Cheque,Pendiente,0
+206,10/17/2025,610,43,3,Tarjeta de Crédito,Cancelado,0
+207,8/6/2025,844,99,7,Cheque,Pendiente,0
+208,6/30/2025,272,9,9,Efectivo,Pendiente,0
+209,1/29/2026,972,17,3,Transferencia,Cancelado,0
+210,9/6/2025,320,38,6,Tarjeta de Crédito,Pendiente,0
+211,6/20/2025,544,84,1,Cheque,Pendiente,0
+212,3/4/2026,278,13,2,Transferencia,Completado,0
+213,12/3/2025,109,73,2,Transferencia,Completado,0
+214,3/1/2026,72,30,6,Tarjeta de Crédito,Completado,0
+215,12/25/2025,894,79,5,Efectivo,Pendiente,0
+216,9/28/2025,159,18,8,Tarjeta de Crédito,Pendiente,0
+217,2/9/2026,192,58,9,Cheque,Pendiente,0
+218,11/23/2025,636,68,7,Tarjeta de Crédito,Pendiente,0
+219,8/31/2025,241,80,3,Tarjeta de Crédito,Cancelado,0
+220,5/26/2025,56,84,5,Tarjeta de Crédito,Completado,0
+221,7/6/2025,97,83,3,Tarjeta de Débito,Pendiente,0
+222,7/3/2025,506,27,10,Cheque,Pendiente,0
+223,9/26/2025,628,82,7,Efectivo,Cancelado,0
+224,12/21/2025,102,49,1,Transferencia,Completado,0
+225,7/10/2025,371,77,1,Efectivo,Cancelado,0
+226,10/20/2025,815,42,4,Transferencia,Completado,0
+227,5/26/2025,207,87,8,Efectivo,Completado,0
+228,1/10/2026,650,19,3,Tarjeta de Crédito,Cancelado,0
+229,3/27/2026,364,62,2,Efectivo,Completado,0
+230,9/5/2025,446,73,6,Transferencia,Pendiente,0
+231,2/26/2026,556,72,3,Tarjeta de Débito,Pendiente,0
+232,7/5/2025,475,48,9,Cheque,Pendiente,0
+233,11/8/2025,728,77,6,Efectivo,Pendiente,0
+234,5/4/2026,67,9,6,Cheque,Completado,0
+235,2/15/2026,558,84,8,Efectivo,Completado,0
+236,12/23/2025,419,45,9,Cheque,Pendiente,0
+237,8/1/2025,149,49,2,Efectivo,Cancelado,0
+238,3/8/2026,992,98,4,Tarjeta de Débito,Cancelado,0
+239,5/13/2026,880,16,1,Transferencia,Pendiente,0
+240,12/5/2025,420,85,8,Cheque,Completado,0
+241,10/23/2025,130,80,2,Tarjeta de Débito,Completado,0
+242,3/15/2026,307,24,4,Transferencia,Completado,0
+243,5/5/2026,203,86,2,Tarjeta de Crédito,Pendiente,0
+244,7/16/2025,292,51,10,Efectivo,Pendiente,0
+245,9/4/2025,618,79,1,Transferencia,Cancelado,0
+246,9/14/2025,442,40,6,Cheque,Pendiente,0
+247,8/31/2025,326,87,3,Cheque,Completado,0
+248,4/18/2026,545,71,8,Tarjeta de Débito,Pendiente,0
+249,8/12/2025,828,93,9,Transferencia,Pendiente,0
+250,8/11/2025,147,66,5,Cheque,Completado,0
+251,10/1/2025,487,1,6,Transferencia,Pendiente,0
+252,12/28/2025,302,46,8,Efectivo,Cancelado,0
+253,1/27/2026,545,10,1,Efectivo,Completado,0
+254,1/30/2026,843,58,10,Efectivo,Cancelado,0
+255,1/20/2026,841,30,2,Efectivo,Pendiente,0
+256,8/14/2025,578,33,3,Tarjeta de Débito,Pendiente,0
+257,6/20/2025,653,73,1,Transferencia,Pendiente,0
+258,6/4/2025,874,38,2,Tarjeta de Débito,Cancelado,0
+259,6/23/2025,261,94,3,Cheque,Pendiente,0
+260,1/29/2026,101,16,4,Efectivo,Cancelado,0
+261,1/6/2026,848,77,9,Cheque,Completado,0
+262,9/7/2025,670,67,8,Transferencia,Cancelado,0
+263,11/24/2025,316,83,1,Transferencia,Completado,0
+264,10/7/2025,949,54,6,Tarjeta de Crédito,Cancelado,0
+265,1/13/2026,622,47,7,Cheque,Pendiente,0
+266,1/28/2026,127,28,2,Tarjeta de Crédito,Cancelado,0
+267,11/27/2025,950,96,1,Efectivo,Pendiente,0
+268,12/12/2025,949,88,9,Tarjeta de Débito,Pendiente,0
+269,9/7/2025,676,17,10,Tarjeta de Crédito,Pendiente,0
+270,4/5/2026,721,64,8,Tarjeta de Crédito,Completado,0
+271,8/4/2025,975,66,9,Tarjeta de Crédito,Cancelado,0
+272,8/13/2025,448,59,1,Efectivo,Completado,0
+273,2/9/2026,353,27,1,Transferencia,Pendiente,0
+274,12/20/2025,224,7,1,Efectivo,Cancelado,0
+275,1/23/2026,183,96,3,Transferencia,Pendiente,0
+276,2/5/2026,981,3,10,Tarjeta de Crédito,Cancelado,0
+277,12/20/2025,768,28,2,Efectivo,Pendiente,0
+278,10/15/2025,858,36,1,Efectivo,Pendiente,0
+279,12/12/2025,91,88,10,Cheque,Cancelado,0
+280,1/24/2026,429,8,4,Tarjeta de Débito,Pendiente,0
+281,6/12/2025,320,81,5,Cheque,Pendiente,0
+282,11/20/2025,824,9,9,Tarjeta de Débito,Completado,0
+283,5/18/2026,332,81,3,Transferencia,Pendiente,0
+284,11/15/2025,198,43,3,Transferencia,Pendiente,0
+285,4/29/2026,992,20,7,Tarjeta de Débito,Cancelado,0
+286,5/23/2025,124,20,4,Tarjeta de Débito,Completado,0
+287,9/24/2025,909,55,10,Transferencia,Cancelado,0
+288,1/9/2026,440,95,2,Efectivo,Cancelado,0
+289,3/21/2026,788,82,5,Tarjeta de Débito,Completado,0
+290,3/16/2026,919,99,3,Transferencia,Pendiente,0
+291,4/3/2026,337,70,3,Transferencia,Completado,0
+292,11/9/2025,39,25,7,Tarjeta de Crédito,Completado,0
+293,9/10/2025,142,23,4,Transferencia,Pendiente,0
+294,10/15/2025,907,11,2,Tarjeta de Débito,Cancelado,0
+295,4/25/2026,603,95,6,Transferencia,Pendiente,0
+296,6/23/2025,124,7,2,Tarjeta de Crédito,Pendiente,0
+297,6/1/2025,743,90,6,Cheque,Completado,0
+298,6/29/2025,981,7,6,Efectivo,Completado,0
+299,12/30/2025,258,65,2,Transferencia,Pendiente,0
+300,3/24/2026,725,54,4,Cheque,Cancelado,0
+301,1/5/2026,789,90,8,Cheque,Completado,0
+302,2/27/2026,853,43,9,Transferencia,Pendiente,0
+303,5/18/2026,344,18,8,Efectivo,Completado,0
+304,10/7/2025,62,28,8,Cheque,Completado,0
+305,8/18/2025,367,15,1,Tarjeta de Crédito,Completado,0
+306,9/12/2025,646,61,2,Transferencia,Completado,0
+307,7/7/2025,77,6,8,Tarjeta de Crédito,Cancelado,0
+308,8/12/2025,310,51,5,Tarjeta de Crédito,Cancelado,0
+309,12/28/2025,213,51,4,Transferencia,Pendiente,0
+310,8/20/2025,235,3,4,Tarjeta de Débito,Completado,0
+311,8/10/2025,104,50,4,Tarjeta de Débito,Completado,0
+312,8/19/2025,984,21,1,Transferencia,Pendiente,0
+313,12/6/2025,227,51,2,Transferencia,Pendiente,0
+314,3/24/2026,512,82,7,Transferencia,Pendiente,0
+315,3/28/2026,732,72,1,Efectivo,Completado,0
+316,8/31/2025,2,6,3,Tarjeta de Débito,Pendiente,0
+317,10/6/2025,273,97,4,Tarjeta de Crédito,Pendiente,0
+318,9/17/2025,259,74,7,Efectivo,Completado,0
+319,11/4/2025,957,81,10,Cheque,Completado,0
+320,5/22/2025,942,64,7,Tarjeta de Crédito,Completado,0
+321,6/5/2025,818,91,3,Efectivo,Pendiente,0
+322,8/25/2025,322,66,10,Cheque,Cancelado,0
+323,1/12/2026,675,25,6,Cheque,Cancelado,0
+324,12/16/2025,270,32,2,Tarjeta de Débito,Completado,0
+325,2/24/2026,945,84,4,Efectivo,Pendiente,0
+326,10/19/2025,972,84,7,Tarjeta de Débito,Pendiente,0
+327,12/13/2025,935,53,1,Tarjeta de Débito,Pendiente,0
+328,5/14/2026,693,96,4,Tarjeta de Crédito,Cancelado,0
+329,6/24/2025,673,59,1,Transferencia,Cancelado,0
+330,12/4/2025,535,47,6,Cheque,Completado,0
+331,8/3/2025,101,97,3,Cheque,Completado,0
+332,1/7/2026,618,95,6,Tarjeta de Débito,Pendiente,0
+333,7/4/2025,631,33,2,Tarjeta de Débito,Cancelado,0
+334,3/20/2026,865,36,10,Transferencia,Completado,0
+335,11/24/2025,887,16,7,Tarjeta de Débito,Cancelado,0
+336,3/24/2026,171,66,9,Transferencia,Pendiente,0
+337,5/13/2026,732,49,10,Tarjeta de Débito,Cancelado,0
+338,2/5/2026,923,75,4,Tarjeta de Débito,Cancelado,0
+339,3/11/2026,293,10,8,Cheque,Completado,0
+340,1/3/2026,923,57,2,Efectivo,Completado,0
+341,10/24/2025,797,49,2,Tarjeta de Débito,Cancelado,0
+342,1/31/2026,397,4,4,Cheque,Completado,0
+343,3/30/2026,743,85,10,Tarjeta de Crédito,Pendiente,0
+344,12/8/2025,232,41,10,Tarjeta de Débito,Cancelado,0
+345,6/24/2025,77,59,1,Cheque,Pendiente,0
+346,5/27/2025,895,72,5,Cheque,Cancelado,0
+347,6/25/2025,394,89,5,Transferencia,Cancelado,0
+348,1/16/2026,497,14,1,Tarjeta de Débito,Pendiente,0
+349,8/9/2025,676,85,8,Transferencia,Completado,0
+350,3/28/2026,430,18,8,Efectivo,Pendiente,0
+351,11/23/2025,762,77,4,Tarjeta de Débito,Pendiente,0
+352,6/7/2025,64,92,5,Tarjeta de Débito,Completado,0
+353,1/5/2026,95,100,6,Efectivo,Pendiente,0
+354,6/7/2025,598,23,5,Efectivo,Pendiente,0
+355,9/4/2025,385,6,9,Transferencia,Cancelado,0
+356,12/23/2025,974,23,6,Transferencia,Completado,0
+357,7/1/2025,102,99,7,Tarjeta de Crédito,Cancelado,0
+358,10/20/2025,323,72,4,Efectivo,Completado,0
+359,6/5/2025,295,82,5,Tarjeta de Crédito,Completado,0
+360,4/2/2026,27,51,5,Tarjeta de Débito,Completado,0
+361,2/6/2026,137,8,3,Cheque,Pendiente,0
+362,10/12/2025,273,8,1,Tarjeta de Crédito,Completado,0
+363,8/4/2025,745,50,7,Tarjeta de Crédito,Completado,0
+364,10/9/2025,837,78,6,Tarjeta de Crédito,Completado,0
+365,6/21/2025,381,23,3,Cheque,Pendiente,0
+366,4/16/2026,862,47,4,Tarjeta de Débito,Cancelado,0
+367,12/4/2025,293,40,4,Transferencia,Cancelado,0
+368,10/13/2025,653,72,1,Cheque,Cancelado,0
+369,6/26/2025,912,74,3,Transferencia,Completado,0
+370,12/1/2025,250,5,3,Cheque,Completado,0
+371,3/7/2026,288,99,3,Tarjeta de Crédito,Completado,0
+372,2/3/2026,506,78,8,Transferencia,Completado,0
+373,5/20/2025,351,24,5,Transferencia,Cancelado,0
+374,11/11/2025,643,59,9,Efectivo,Cancelado,0
+375,7/31/2025,793,2,8,Tarjeta de Crédito,Completado,0
+376,10/16/2025,157,28,2,Tarjeta de Débito,Cancelado,0
+377,4/18/2026,638,33,7,Tarjeta de Crédito,Pendiente,0
+378,11/18/2025,960,16,4,Tarjeta de Débito,Pendiente,0
+379,3/26/2026,881,74,3,Efectivo,Completado,0
+380,4/13/2026,662,69,1,Transferencia,Cancelado,0
+381,10/21/2025,162,77,1,Efectivo,Completado,0
+382,10/8/2025,563,13,9,Tarjeta de Crédito,Pendiente,0
+383,9/9/2025,350,100,9,Cheque,Completado,0
+384,1/20/2026,238,60,3,Transferencia,Cancelado,0
+385,11/26/2025,719,35,9,Cheque,Cancelado,0
+386,1/25/2026,488,92,9,Transferencia,Pendiente,0
+387,4/27/2026,980,90,7,Cheque,Cancelado,0
+388,11/15/2025,371,45,2,Efectivo,Cancelado,0
+389,7/4/2025,285,32,10,Tarjeta de Débito,Cancelado,0
+390,4/5/2026,541,44,5,Cheque,Cancelado,0
+391,2/18/2026,665,23,2,Tarjeta de Crédito,Completado,0
+392,10/29/2025,357,61,2,Transferencia,Pendiente,0
+393,8/23/2025,617,39,2,Cheque,Pendiente,0
+394,2/1/2026,657,2,5,Tarjeta de Débito,Cancelado,0
+395,6/13/2025,147,30,10,Tarjeta de Débito,Cancelado,0
+396,8/22/2025,924,46,4,Tarjeta de Débito,Cancelado,0
+397,9/23/2025,665,92,5,Tarjeta de Débito,Pendiente,0
+398,3/18/2026,670,80,7,Efectivo,Pendiente,0
+399,4/14/2026,682,48,3,Cheque,Pendiente,0
+400,7/27/2025,473,75,6,Cheque,Pendiente,0
+401,4/19/2026,560,4,9,Cheque,Completado,0
+402,1/8/2026,772,99,8,Tarjeta de Crédito,Completado,0
+403,3/27/2026,786,27,5,Efectivo,Completado,0
+404,1/17/2026,108,62,5,Cheque,Cancelado,0
+405,1/7/2026,566,44,8,Transferencia,Completado,0
+406,4/16/2026,741,79,9,Tarjeta de Débito,Completado,0
+407,11/3/2025,334,89,3,Cheque,Cancelado,0
+408,12/9/2025,805,3,1,Efectivo,Cancelado,0
+409,3/13/2026,987,34,2,Tarjeta de Crédito,Pendiente,0
+410,5/9/2026,614,46,8,Transferencia,Pendiente,0
+411,2/9/2026,625,22,10,Tarjeta de Débito,Completado,0
+412,3/31/2026,475,81,4,Transferencia,Pendiente,0
+413,8/30/2025,647,15,4,Efectivo,Completado,0
+414,3/6/2026,164,65,6,Tarjeta de Débito,Pendiente,0
+415,2/14/2026,871,6,4,Tarjeta de Débito,Cancelado,0
+416,6/1/2025,872,16,4,Tarjeta de Crédito,Cancelado,0
+417,1/14/2026,450,18,9,Tarjeta de Débito,Cancelado,0
+418,6/4/2025,415,9,6,Tarjeta de Débito,Cancelado,0
+419,7/8/2025,904,71,8,Transferencia,Completado,0
+420,1/23/2026,1,74,9,Efectivo,Cancelado,0
+421,11/25/2025,150,61,3,Tarjeta de Débito,Completado,0
+422,1/17/2026,426,75,4,Efectivo,Cancelado,0
+423,3/26/2026,624,38,5,Tarjeta de Crédito,Completado,0
+424,6/3/2025,594,63,7,Efectivo,Cancelado,0
+425,12/28/2025,862,49,9,Tarjeta de Crédito,Cancelado,0
+426,6/25/2025,508,69,5,Efectivo,Pendiente,0
+427,3/8/2026,629,61,3,Cheque,Cancelado,0
+428,4/1/2026,805,93,5,Efectivo,Pendiente,0
+429,8/16/2025,952,45,7,Transferencia,Cancelado,0
+430,9/19/2025,169,80,2,Transferencia,Pendiente,0
+431,2/17/2026,264,10,8,Tarjeta de Crédito,Cancelado,0
+432,3/20/2026,775,88,9,Tarjeta de Débito,Completado,0
+433,9/15/2025,656,25,2,Tarjeta de Crédito,Pendiente,0
+434,11/26/2025,8,42,3,Tarjeta de Crédito,Completado,0
+435,1/18/2026,307,31,1,Tarjeta de Crédito,Completado,0
+436,6/27/2025,892,95,7,Cheque,Completado,0
+437,5/24/2025,704,46,8,Efectivo,Completado,0
+438,11/22/2025,826,51,4,Transferencia,Pendiente,0
+439,1/2/2026,946,35,9,Cheque,Cancelado,0
+440,7/8/2025,413,58,4,Tarjeta de Crédito,Cancelado,0
+441,3/23/2026,186,86,1,Cheque,Completado,0
+442,3/12/2026,781,100,5,Tarjeta de Débito,Pendiente,0
+443,7/30/2025,750,2,4,Transferencia,Pendiente,0
+444,5/25/2025,427,18,3,Efectivo,Completado,0
+445,8/27/2025,749,49,3,Transferencia,Cancelado,0
+446,1/27/2026,169,74,1,Cheque,Cancelado,0
+447,10/28/2025,108,25,1,Cheque,Cancelado,0
+448,6/16/2025,716,18,6,Efectivo,Completado,0
+449,4/11/2026,765,32,8,Efectivo,Completado,0
+450,11/30/2025,449,5,2,Transferencia,Cancelado,0
+451,5/7/2026,409,10,9,Cheque,Cancelado,0
+452,5/7/2026,750,21,8,Efectivo,Cancelado,0
+453,11/20/2025,100,34,8,Tarjeta de Crédito,Cancelado,0
+454,12/20/2025,344,12,5,Tarjeta de Débito,Pendiente,0
+455,12/30/2025,627,37,2,Tarjeta de Crédito,Pendiente,0
+456,3/15/2026,858,7,10,Efectivo,Completado,0
+457,6/14/2025,727,21,3,Transferencia,Cancelado,0
+458,5/26/2025,669,34,5,Transferencia,Pendiente,0
+459,2/14/2026,964,31,4,Tarjeta de Débito,Completado,0
+460,2/3/2026,919,76,3,Tarjeta de Crédito,Pendiente,0
+461,9/11/2025,339,67,10,Transferencia,Cancelado,0
+462,12/13/2025,770,98,8,Transferencia,Completado,0
+463,8/26/2025,244,55,10,Transferencia,Pendiente,0
+464,12/7/2025,592,90,9,Cheque,Pendiente,0
+465,9/13/2025,771,100,6,Cheque,Cancelado,0
+466,10/17/2025,950,46,5,Tarjeta de Débito,Cancelado,0
+467,5/15/2026,755,83,6,Tarjeta de Crédito,Cancelado,0
+468,10/29/2025,841,82,5,Efectivo,Completado,0
+469,7/20/2025,2,65,1,Tarjeta de Crédito,Cancelado,0
+470,3/11/2026,987,13,3,Tarjeta de Crédito,Completado,0
+471,3/27/2026,375,69,6,Tarjeta de Débito,Pendiente,0
+472,4/10/2026,94,33,3,Tarjeta de Crédito,Pendiente,0
+473,2/24/2026,986,57,10,Tarjeta de Crédito,Completado,0
+474,5/24/2025,375,42,6,Cheque,Cancelado,0
+475,10/13/2025,21,42,6,Tarjeta de Crédito,Completado,0
+476,4/28/2026,305,50,5,Transferencia,Pendiente,0
+477,3/2/2026,42,44,5,Transferencia,Completado,0
+478,12/3/2025,733,43,4,Cheque,Cancelado,0
+479,11/20/2025,187,10,9,Tarjeta de Crédito,Cancelado,0
+480,5/30/2025,347,91,4,Efectivo,Cancelado,0
+481,4/9/2026,672,72,1,Cheque,Completado,0
+482,1/31/2026,118,65,2,Transferencia,Cancelado,0
+483,8/27/2025,503,11,7,Tarjeta de Débito,Cancelado,0
+484,10/9/2025,699,4,5,Efectivo,Completado,0
+485,5/3/2026,722,32,2,Tarjeta de Débito,Completado,0
+486,12/11/2025,693,25,2,Efectivo,Completado,0
+487,6/9/2025,797,29,6,Tarjeta de Crédito,Completado,0
+488,6/30/2025,536,70,7,Efectivo,Completado,0
+489,5/18/2026,59,38,4,Tarjeta de Crédito,Completado,0
+490,1/14/2026,336,76,8,Tarjeta de Crédito,Cancelado,0
+491,1/3/2026,129,44,3,Tarjeta de Débito,Completado,0
+492,3/23/2026,691,14,3,Cheque,Completado,0
+493,8/19/2025,989,87,2,Efectivo,Completado,0
+494,5/7/2026,900,35,3,Transferencia,Pendiente,0
+495,3/2/2026,355,70,6,Tarjeta de Crédito,Completado,0
+496,2/3/2026,964,56,9,Cheque,Cancelado,0
+497,12/3/2025,882,40,9,Cheque,Pendiente,0
+498,12/4/2025,568,74,10,Tarjeta de Crédito,Completado,0
+499,6/2/2025,303,56,1,Tarjeta de Crédito,Cancelado,0
+500,3/4/2026,590,54,5,Cheque,Cancelado,0
+501,6/3/2025,378,99,2,Tarjeta de Crédito,Completado,0
+502,9/3/2025,920,96,7,Cheque,Cancelado,0
+503,2/6/2026,266,24,8,Cheque,Completado,0
+504,2/3/2026,37,15,10,Cheque,Pendiente,0
+505,10/14/2025,836,89,8,Cheque,Cancelado,0
+506,7/19/2025,310,93,10,Tarjeta de Débito,Completado,0
+507,12/24/2025,965,22,2,Cheque,Pendiente,0
+508,3/2/2026,354,42,1,Transferencia,Completado,0
+509,5/20/2025,732,84,5,Tarjeta de Débito,Completado,0
+510,8/2/2025,35,11,8,Transferencia,Cancelado,0
+511,8/2/2025,102,26,10,Cheque,Pendiente,0
+512,7/24/2025,779,49,5,Tarjeta de Crédito,Pendiente,0
+513,8/22/2025,180,77,7,Cheque,Cancelado,0
+514,7/8/2025,977,15,5,Transferencia,Completado,0
+515,2/10/2026,895,97,1,Efectivo,Pendiente,0
+516,3/28/2026,608,74,8,Tarjeta de Crédito,Cancelado,0
+517,11/13/2025,126,49,5,Tarjeta de Débito,Cancelado,0
+518,11/7/2025,194,41,8,Tarjeta de Crédito,Cancelado,0
+519,1/21/2026,636,86,4,Tarjeta de Crédito,Pendiente,0
+520,9/18/2025,73,51,6,Tarjeta de Débito,Cancelado,0
+521,3/22/2026,743,28,6,Transferencia,Pendiente,0
+522,10/13/2025,122,9,5,Tarjeta de Débito,Pendiente,0
+523,5/9/2026,976,63,7,Efectivo,Completado,0
+524,3/30/2026,70,47,10,Tarjeta de Crédito,Pendiente,0
+525,2/15/2026,545,87,4,Transferencia,Cancelado,0
+526,4/14/2026,312,9,6,Cheque,Pendiente,0
+527,1/15/2026,972,84,6,Transferencia,Cancelado,0
+528,10/13/2025,366,23,2,Transferencia,Pendiente,0
+529,7/13/2025,256,47,3,Cheque,Pendiente,0
+530,2/22/2026,218,40,4,Cheque,Completado,0
+531,5/11/2026,575,26,4,Cheque,Pendiente,0
+532,4/7/2026,133,51,10,Efectivo,Completado,0
+533,6/23/2025,379,16,2,Efectivo,Pendiente,0
+534,2/20/2026,880,25,7,Tarjeta de Crédito,Pendiente,0
+535,5/14/2026,727,45,7,Transferencia,Completado,0
+536,12/19/2025,842,37,10,Cheque,Pendiente,0
+537,8/1/2025,780,99,2,Cheque,Completado,0
+538,6/16/2025,635,74,10,Cheque,Cancelado,0
+539,1/27/2026,154,41,9,Transferencia,Completado,0
+540,9/4/2025,796,23,4,Efectivo,Pendiente,0
+541,2/27/2026,322,65,3,Efectivo,Cancelado,0
+542,12/10/2025,185,13,4,Tarjeta de Débito,Completado,0
+543,7/12/2025,98,65,8,Cheque,Pendiente,0
+544,9/12/2025,658,86,4,Cheque,Completado,0
+545,8/27/2025,69,68,2,Cheque,Cancelado,0
+546,3/24/2026,563,46,10,Tarjeta de Crédito,Completado,0
+547,5/11/2026,898,85,6,Cheque,Cancelado,0
+548,10/24/2025,443,74,9,Tarjeta de Débito,Completado,0
+549,4/9/2026,247,33,8,Efectivo,Completado,0
+550,2/7/2026,789,3,7,Cheque,Completado,0
+551,2/20/2026,579,26,4,Efectivo,Cancelado,0
+552,5/3/2026,976,90,3,Efectivo,Completado,0
+553,7/26/2025,13,9,7,Transferencia,Cancelado,0
+554,8/8/2025,362,20,10,Efectivo,Pendiente,0
+555,12/11/2025,62,33,10,Transferencia,Cancelado,0
+556,11/23/2025,990,59,9,Tarjeta de Crédito,Completado,0
+557,6/16/2025,207,82,6,Cheque,Completado,0
+558,8/30/2025,409,41,1,Tarjeta de Débito,Completado,0
+559,7/27/2025,324,26,9,Tarjeta de Crédito,Pendiente,0
+560,9/12/2025,907,76,1,Efectivo,Completado,0
+561,12/15/2025,670,11,8,Cheque,Pendiente,0
+562,11/27/2025,42,40,6,Tarjeta de Débito,Completado,0
+563,8/3/2025,820,58,5,Efectivo,Pendiente,0
+564,2/11/2026,877,87,4,Tarjeta de Crédito,Pendiente,0
+565,3/31/2026,16,34,1,Transferencia,Cancelado,0
+566,3/10/2026,817,85,6,Tarjeta de Crédito,Cancelado,0
+567,4/17/2026,346,33,2,Efectivo,Cancelado,0
+568,10/17/2025,968,89,9,Efectivo,Pendiente,0
+569,9/3/2025,893,26,6,Transferencia,Cancelado,0
+570,4/11/2026,989,12,9,Tarjeta de Débito,Pendiente,0
+571,6/5/2025,866,40,7,Cheque,Pendiente,0
+572,5/31/2025,553,53,7,Cheque,Cancelado,0
+573,2/6/2026,586,55,3,Efectivo,Cancelado,0
+574,11/10/2025,187,33,7,Efectivo,Pendiente,0
+575,1/8/2026,36,14,9,Cheque,Completado,0
+576,10/12/2025,267,95,3,Tarjeta de Crédito,Completado,0
+577,12/4/2025,641,77,4,Efectivo,Pendiente,0
+578,2/19/2026,454,46,8,Transferencia,Cancelado,0
+579,11/24/2025,720,64,9,Tarjeta de Crédito,Cancelado,0
+580,1/13/2026,10,30,9,Cheque,Pendiente,0
+581,1/9/2026,858,90,3,Tarjeta de Crédito,Cancelado,0
+582,6/6/2025,784,93,1,Efectivo,Cancelado,0
+583,3/15/2026,943,88,8,Cheque,Pendiente,0
+584,4/14/2026,811,20,8,Tarjeta de Crédito,Pendiente,0
+585,10/22/2025,60,23,7,Transferencia,Completado,0
+586,10/13/2025,337,52,6,Efectivo,Cancelado,0
+587,9/28/2025,233,73,6,Tarjeta de Débito,Pendiente,0
+588,3/24/2026,659,25,6,Efectivo,Completado,0
+589,8/26/2025,241,78,7,Transferencia,Completado,0
+590,4/8/2026,28,69,10,Tarjeta de Débito,Pendiente,0
+591,10/12/2025,736,8,10,Transferencia,Cancelado,0
+592,3/6/2026,89,44,2,Tarjeta de Débito,Cancelado,0
+593,8/30/2025,529,41,5,Transferencia,Cancelado,0
+594,5/12/2026,130,27,4,Cheque,Cancelado,0
+595,3/18/2026,793,98,3,Tarjeta de Débito,Pendiente,0
+596,12/23/2025,287,50,9,Tarjeta de Débito,Completado,0
+597,11/27/2025,684,64,9,Cheque,Completado,0
+598,5/29/2025,402,27,9,Tarjeta de Crédito,Completado,0
+599,8/25/2025,118,69,4,Transferencia,Cancelado,0
+600,5/14/2026,926,96,4,Tarjeta de Crédito,Completado,0
+601,10/29/2025,724,66,8,Tarjeta de Débito,Cancelado,0
+602,1/25/2026,495,24,9,Tarjeta de Crédito,Completado,0
+603,1/8/2026,331,44,2,Tarjeta de Débito,Cancelado,0
+604,9/22/2025,154,53,8,Tarjeta de Débito,Pendiente,0
+605,10/5/2025,737,83,4,Tarjeta de Débito,Completado,0
+606,5/9/2026,33,38,7,Tarjeta de Crédito,Cancelado,0
+607,5/11/2026,350,78,2,Tarjeta de Débito,Pendiente,0
+608,6/15/2025,995,95,3,Tarjeta de Crédito,Completado,0
+609,11/19/2025,929,84,6,Efectivo,Completado,0
+610,10/19/2025,20,67,3,Efectivo,Completado,0
+611,2/11/2026,877,72,2,Transferencia,Pendiente,0
+612,4/25/2026,690,99,1,Tarjeta de Débito,Cancelado,0
+613,4/29/2026,422,74,2,Transferencia,Cancelado,0
+614,9/12/2025,859,92,8,Tarjeta de Débito,Pendiente,0
+615,10/19/2025,924,3,4,Transferencia,Pendiente,0
+616,8/30/2025,425,10,5,Efectivo,Pendiente,0
+617,5/16/2026,632,84,3,Tarjeta de Débito,Completado,0
+618,1/11/2026,136,27,8,Tarjeta de Débito,Completado,0
+619,9/29/2025,988,31,4,Efectivo,Pendiente,0
+620,4/5/2026,816,87,3,Transferencia,Completado,0
+621,10/12/2025,203,11,6,Tarjeta de Crédito,Cancelado,0
+622,4/19/2026,35,95,8,Cheque,Cancelado,0
+623,10/24/2025,690,66,4,Transferencia,Cancelado,0
+624,2/13/2026,811,83,3,Tarjeta de Débito,Cancelado,0
+625,2/15/2026,87,93,5,Tarjeta de Débito,Pendiente,0
+626,5/4/2026,970,21,4,Tarjeta de Débito,Pendiente,0
+627,3/10/2026,458,76,9,Cheque,Pendiente,0
+628,10/31/2025,400,100,4,Efectivo,Completado,0
+629,9/26/2025,596,10,8,Tarjeta de Débito,Pendiente,0
+630,11/18/2025,954,59,9,Efectivo,Completado,0
+631,12/12/2025,455,92,5,Cheque,Completado,0
+632,3/28/2026,462,27,1,Transferencia,Pendiente,0
+633,7/6/2025,674,57,7,Efectivo,Completado,0
+634,12/28/2025,940,68,2,Tarjeta de Débito,Completado,0
+635,8/23/2025,441,41,10,Efectivo,Completado,0
+636,2/24/2026,804,77,9,Efectivo,Cancelado,0
+637,1/21/2026,925,29,5,Efectivo,Cancelado,0
+638,2/26/2026,783,22,1,Tarjeta de Débito,Completado,0
+639,4/5/2026,392,85,6,Cheque,Completado,0
+640,12/28/2025,887,74,1,Transferencia,Cancelado,0
+641,10/14/2025,170,70,10,Tarjeta de Débito,Cancelado,0
+642,12/18/2025,649,80,10,Cheque,Pendiente,0
+643,10/23/2025,209,97,1,Cheque,Completado,0
+644,1/5/2026,990,8,3,Efectivo,Completado,0
+645,7/31/2025,859,13,8,Efectivo,Cancelado,0
+646,11/18/2025,254,69,6,Tarjeta de Débito,Cancelado,0
+647,12/18/2025,528,83,7,Tarjeta de Crédito,Completado,0
+648,10/1/2025,890,54,10,Tarjeta de Crédito,Completado,0
+649,8/28/2025,995,32,10,Tarjeta de Débito,Cancelado,0
+650,1/26/2026,79,32,10,Efectivo,Cancelado,0
+651,5/6/2026,917,63,10,Tarjeta de Débito,Completado,0
+652,7/1/2025,565,93,5,Transferencia,Pendiente,0
+653,6/14/2025,198,99,6,Tarjeta de Débito,Cancelado,0
+654,3/12/2026,81,5,5,Tarjeta de Crédito,Pendiente,0
+655,12/21/2025,825,85,2,Tarjeta de Crédito,Completado,0
+656,12/28/2025,979,81,10,Efectivo,Pendiente,0
+657,1/3/2026,443,64,6,Transferencia,Cancelado,0
+658,3/26/2026,390,8,8,Efectivo,Pendiente,0
+659,5/6/2026,199,63,8,Efectivo,Pendiente,0
+660,5/3/2026,718,57,9,Efectivo,Cancelado,0
+661,6/18/2025,47,96,2,Tarjeta de Débito,Pendiente,0
+662,9/21/2025,697,65,10,Transferencia,Pendiente,0
+663,8/16/2025,703,54,7,Cheque,Completado,0
+664,1/9/2026,184,27,3,Tarjeta de Débito,Pendiente,0
+665,9/30/2025,761,26,6,Efectivo,Pendiente,0
+666,1/23/2026,605,71,7,Transferencia,Completado,0
+667,2/17/2026,136,26,4,Cheque,Cancelado,0
+668,5/1/2026,653,4,8,Transferencia,Pendiente,0
+669,6/16/2025,760,81,3,Efectivo,Cancelado,0
+670,2/12/2026,967,56,1,Tarjeta de Débito,Completado,0
+671,12/29/2025,169,47,6,Tarjeta de Débito,Pendiente,0
+672,10/9/2025,713,5,8,Cheque,Pendiente,0
+673,6/30/2025,974,98,10,Cheque,Pendiente,0
+674,7/24/2025,123,75,2,Transferencia,Completado,0
+675,11/23/2025,288,92,9,Tarjeta de Débito,Completado,0
+676,12/7/2025,90,41,4,Efectivo,Pendiente,0
+677,11/23/2025,868,87,3,Tarjeta de Crédito,Pendiente,0
+678,6/24/2025,655,94,8,Transferencia,Cancelado,0
+679,4/19/2026,929,32,5,Cheque,Completado,0
+680,10/9/2025,127,58,7,Cheque,Completado,0
+681,2/24/2026,640,26,7,Transferencia,Cancelado,0
+682,1/13/2026,205,87,9,Transferencia,Completado,0
+683,3/4/2026,875,77,1,Tarjeta de Crédito,Cancelado,0
+684,9/6/2025,986,90,7,Cheque,Cancelado,0
+685,8/1/2025,219,97,10,Tarjeta de Débito,Completado,0
+686,2/25/2026,155,68,3,Efectivo,Completado,0
+687,6/26/2025,233,81,8,Efectivo,Cancelado,0
+688,6/23/2025,593,1,3,Efectivo,Pendiente,0
+689,10/30/2025,89,38,8,Efectivo,Completado,0
+690,1/7/2026,247,6,9,Tarjeta de Crédito,Cancelado,0
+691,8/16/2025,311,56,2,Transferencia,Completado,0
+692,4/6/2026,429,63,9,Transferencia,Completado,0
+693,10/8/2025,718,92,4,Tarjeta de Débito,Completado,0
+694,11/22/2025,841,28,6,Tarjeta de Crédito,Cancelado,0
+695,9/14/2025,821,52,5,Cheque,Cancelado,0
+696,5/30/2025,168,78,5,Transferencia,Completado,0
+697,7/14/2025,605,19,9,Transferencia,Pendiente,0
+698,3/10/2026,4,35,3,Transferencia,Cancelado,0
+699,11/26/2025,685,80,2,Transferencia,Completado,0
+700,2/14/2026,839,41,7,Tarjeta de Débito,Cancelado,0
+701,3/29/2026,467,39,2,Transferencia,Cancelado,0
+702,2/14/2026,638,1,8,Transferencia,Completado,0
+703,11/2/2025,187,94,4,Tarjeta de Crédito,Pendiente,0
+704,1/14/2026,162,34,4,Tarjeta de Crédito,Cancelado,0
+705,11/5/2025,956,84,3,Tarjeta de Crédito,Pendiente,0
+706,1/22/2026,801,23,7,Efectivo,Completado,0
+707,5/31/2025,559,3,4,Cheque,Pendiente,0
+708,9/18/2025,84,69,10,Transferencia,Completado,0
+709,10/3/2025,70,92,8,Tarjeta de Débito,Cancelado,0
+710,8/24/2025,360,50,8,Cheque,Cancelado,0
+711,10/5/2025,27,86,1,Cheque,Completado,0
+712,1/4/2026,504,80,9,Transferencia,Cancelado,0
+713,4/24/2026,326,65,1,Tarjeta de Débito,Cancelado,0
+714,10/4/2025,450,56,9,Efectivo,Cancelado,0
+715,2/25/2026,825,45,6,Tarjeta de Crédito,Cancelado,0
+716,1/1/2026,183,73,7,Transferencia,Pendiente,0
+717,3/4/2026,612,36,3,Tarjeta de Crédito,Pendiente,0
+718,10/14/2025,809,47,7,Tarjeta de Crédito,Cancelado,0
+719,6/14/2025,967,1,7,Tarjeta de Crédito,Cancelado,0
+720,7/22/2025,635,13,8,Transferencia,Cancelado,0
+721,5/31/2025,695,19,9,Transferencia,Cancelado,0
+722,10/30/2025,360,53,9,Transferencia,Completado,0
+723,4/10/2026,18,58,7,Cheque,Completado,0
+724,7/30/2025,76,50,10,Tarjeta de Crédito,Completado,0
+725,6/4/2025,734,33,2,Efectivo,Pendiente,0
+726,4/11/2026,27,51,8,Efectivo,Pendiente,0
+727,3/22/2026,877,51,9,Tarjeta de Débito,Pendiente,0
+728,3/23/2026,115,19,5,Transferencia,Pendiente,0
+729,7/30/2025,87,48,8,Efectivo,Pendiente,0
+730,1/21/2026,590,74,4,Transferencia,Completado,0
+731,5/29/2025,218,77,4,Transferencia,Pendiente,0
+732,9/28/2025,722,79,5,Efectivo,Cancelado,0
+733,10/19/2025,274,85,8,Efectivo,Cancelado,0
+734,8/20/2025,15,38,8,Tarjeta de Crédito,Pendiente,0
+735,11/6/2025,975,21,1,Tarjeta de Débito,Completado,0
+736,5/20/2025,427,96,4,Cheque,Pendiente,0
+737,11/29/2025,103,40,8,Efectivo,Pendiente,0
+738,5/29/2025,492,4,10,Tarjeta de Débito,Completado,0
+739,2/27/2026,936,28,3,Efectivo,Pendiente,0
+740,9/1/2025,918,36,3,Tarjeta de Crédito,Completado,0
+741,3/9/2026,151,14,1,Efectivo,Completado,0
+742,4/15/2026,579,42,9,Tarjeta de Crédito,Cancelado,0
+743,12/24/2025,560,93,2,Tarjeta de Débito,Cancelado,0
+744,1/11/2026,373,79,2,Cheque,Pendiente,0
+745,5/13/2026,94,15,5,Transferencia,Pendiente,0
+746,10/25/2025,285,89,6,Tarjeta de Crédito,Pendiente,0
+747,7/6/2025,832,29,1,Transferencia,Pendiente,0
+748,3/5/2026,554,30,9,Tarjeta de Débito,Cancelado,0
+749,5/7/2026,804,57,8,Transferencia,Completado,0
+750,8/18/2025,728,98,10,Transferencia,Pendiente,0
+751,12/22/2025,601,83,7,Tarjeta de Crédito,Pendiente,0
+752,11/28/2025,265,51,4,Efectivo,Cancelado,0
+753,12/30/2025,981,95,3,Tarjeta de Débito,Pendiente,0
+754,8/27/2025,596,50,9,Transferencia,Completado,0
+755,4/10/2026,941,82,4,Efectivo,Cancelado,0
+756,5/19/2026,408,53,6,Efectivo,Completado,0
+757,6/16/2025,249,46,9,Tarjeta de Débito,Pendiente,0
+758,5/29/2025,723,65,8,Tarjeta de Débito,Pendiente,0
+759,5/4/2026,455,96,8,Tarjeta de Crédito,Cancelado,0
+760,9/2/2025,647,45,2,Transferencia,Cancelado,0
+761,4/28/2026,425,10,10,Tarjeta de Crédito,Pendiente,0
+762,9/24/2025,300,63,3,Transferencia,Pendiente,0
+763,3/9/2026,405,49,8,Tarjeta de Crédito,Cancelado,0
+764,12/12/2025,997,4,5,Cheque,Completado,0
+765,3/10/2026,36,8,9,Tarjeta de Débito,Cancelado,0
+766,2/9/2026,87,17,4,Efectivo,Pendiente,0
+767,4/30/2026,654,72,4,Efectivo,Completado,0
+768,6/13/2025,319,35,7,Tarjeta de Débito,Cancelado,0
+769,2/13/2026,103,79,1,Tarjeta de Crédito,Pendiente,0
+770,10/30/2025,517,3,2,Cheque,Cancelado,0
+771,5/10/2026,402,53,10,Cheque,Pendiente,0
+772,2/18/2026,831,18,2,Cheque,Completado,0
+773,8/4/2025,699,52,1,Tarjeta de Crédito,Completado,0
+774,5/27/2025,281,98,3,Tarjeta de Débito,Pendiente,0
+775,1/3/2026,775,91,7,Tarjeta de Crédito,Completado,0
+776,1/22/2026,845,19,2,Tarjeta de Débito,Completado,0
+777,4/25/2026,648,70,6,Cheque,Completado,0
+778,3/1/2026,258,58,4,Transferencia,Cancelado,0
+779,9/18/2025,552,3,5,Tarjeta de Débito,Pendiente,0
+780,10/13/2025,259,90,5,Transferencia,Cancelado,0
+781,9/9/2025,367,18,1,Transferencia,Completado,0
+782,4/20/2026,412,63,6,Transferencia,Completado,0
+783,9/11/2025,895,87,5,Cheque,Cancelado,0
+784,8/16/2025,742,35,3,Transferencia,Cancelado,0
+785,8/30/2025,586,70,1,Cheque,Pendiente,0
+786,1/1/2026,678,96,8,Efectivo,Pendiente,0
+787,3/20/2026,503,41,3,Efectivo,Cancelado,0
+788,10/31/2025,868,64,7,Cheque,Cancelado,0
+789,12/16/2025,21,3,8,Tarjeta de Débito,Completado,0
+790,6/18/2025,560,9,7,Tarjeta de Crédito,Cancelado,0
+791,7/27/2025,510,90,2,Transferencia,Completado,0
+792,4/2/2026,896,81,8,Transferencia,Cancelado,0
+793,2/3/2026,908,9,5,Efectivo,Pendiente,0
+794,1/14/2026,53,23,4,Efectivo,Pendiente,0
+795,4/26/2026,750,73,3,Cheque,Cancelado,0
+796,4/10/2026,150,7,6,Tarjeta de Débito,Pendiente,0
+797,12/8/2025,95,54,6,Tarjeta de Débito,Pendiente,0
+798,3/9/2026,960,46,3,Transferencia,Pendiente,0
+799,3/12/2026,852,94,3,Cheque,Completado,0
+800,11/19/2025,555,94,5,Transferencia,Pendiente,0
+801,7/30/2025,826,10,3,Tarjeta de Débito,Cancelado,0
+802,7/15/2025,651,3,3,Tarjeta de Crédito,Cancelado,0
+803,8/12/2025,943,80,3,Tarjeta de Débito,Cancelado,0
+804,1/10/2026,931,29,3,Efectivo,Cancelado,0
+805,5/24/2025,50,40,6,Cheque,Completado,0
+806,3/24/2026,579,45,6,Transferencia,Pendiente,0
+807,11/13/2025,646,18,10,Cheque,Cancelado,0
+808,4/18/2026,981,35,6,Transferencia,Completado,0
+809,4/17/2026,892,78,1,Tarjeta de Débito,Completado,0
+810,11/19/2025,785,20,3,Transferencia,Pendiente,0
+811,1/3/2026,807,67,8,Efectivo,Cancelado,0
+812,2/25/2026,414,69,5,Transferencia,Pendiente,0
+813,10/25/2025,371,44,10,Cheque,Cancelado,0
+814,11/11/2025,250,51,1,Efectivo,Cancelado,0
+815,10/21/2025,515,13,5,Transferencia,Completado,0
+816,10/23/2025,722,60,4,Cheque,Cancelado,0
+817,5/24/2025,22,6,6,Tarjeta de Crédito,Cancelado,0
+818,6/17/2025,621,34,10,Cheque,Completado,0
+819,7/16/2025,548,2,1,Cheque,Cancelado,0
+820,4/10/2026,700,6,9,Cheque,Cancelado,0
+821,10/23/2025,588,82,7,Efectivo,Pendiente,0
+822,2/10/2026,76,50,10,Cheque,Pendiente,0
+823,1/25/2026,38,75,7,Cheque,Pendiente,0
+824,11/22/2025,885,93,5,Transferencia,Cancelado,0
+825,3/11/2026,774,90,2,Transferencia,Cancelado,0
+826,3/10/2026,601,10,5,Tarjeta de Crédito,Completado,0
+827,11/6/2025,734,25,8,Tarjeta de Crédito,Pendiente,0
+828,8/18/2025,363,45,1,Tarjeta de Crédito,Completado,0
+829,7/9/2025,852,98,8,Tarjeta de Débito,Cancelado,0
+830,11/14/2025,580,73,1,Tarjeta de Crédito,Cancelado,0
+831,9/9/2025,786,38,4,Tarjeta de Débito,Completado,0
+832,6/12/2025,912,54,1,Tarjeta de Crédito,Pendiente,0
+833,4/26/2026,987,1,8,Tarjeta de Débito,Pendiente,0
+834,8/28/2025,911,16,7,Tarjeta de Crédito,Completado,0
+835,10/5/2025,534,52,3,Cheque,Cancelado,0
+836,6/23/2025,676,53,4,Tarjeta de Crédito,Pendiente,0
+837,2/3/2026,121,32,9,Tarjeta de Crédito,Pendiente,0
+838,5/25/2025,619,93,5,Tarjeta de Crédito,Pendiente,0
+839,9/24/2025,159,16,4,Cheque,Pendiente,0
+840,11/21/2025,2,52,8,Efectivo,Completado,0
+841,5/15/2026,936,61,3,Efectivo,Cancelado,0
+842,8/7/2025,520,29,2,Tarjeta de Débito,Completado,0
+843,11/24/2025,347,18,9,Transferencia,Pendiente,0
+844,12/12/2025,57,29,10,Tarjeta de Crédito,Cancelado,0
+845,2/1/2026,408,100,3,Tarjeta de Crédito,Cancelado,0
+846,6/28/2025,678,50,1,Tarjeta de Débito,Cancelado,0
+847,8/17/2025,968,5,7,Cheque,Pendiente,0
+848,8/15/2025,476,31,2,Cheque,Completado,0
+849,12/3/2025,554,48,1,Tarjeta de Crédito,Completado,0
+850,6/7/2025,293,72,8,Tarjeta de Débito,Pendiente,0
+851,7/27/2025,944,53,5,Efectivo,Completado,0
+852,7/12/2025,502,50,6,Tarjeta de Crédito,Completado,0
+853,12/19/2025,252,38,7,Cheque,Pendiente,0
+854,6/12/2025,211,11,2,Tarjeta de Crédito,Pendiente,0
+855,9/21/2025,53,44,9,Tarjeta de Débito,Completado,0
+856,9/4/2025,70,11,7,Efectivo,Completado,0
+857,3/17/2026,680,32,7,Tarjeta de Crédito,Cancelado,0
+858,7/4/2025,410,31,6,Efectivo,Pendiente,0
+859,9/12/2025,220,14,7,Tarjeta de Crédito,Completado,0
+860,2/22/2026,430,16,8,Cheque,Completado,0
+861,1/22/2026,772,58,7,Tarjeta de Crédito,Completado,0
+862,5/1/2026,567,34,3,Tarjeta de Crédito,Cancelado,0
+863,10/23/2025,813,72,4,Efectivo,Completado,0
+864,7/9/2025,480,45,5,Transferencia,Completado,0
+865,4/18/2026,57,52,1,Efectivo,Cancelado,0
+866,1/18/2026,714,19,3,Cheque,Pendiente,0
+867,6/14/2025,476,30,7,Transferencia,Pendiente,0
+868,10/21/2025,650,42,9,Tarjeta de Crédito,Cancelado,0
+869,7/16/2025,999,39,3,Tarjeta de Crédito,Cancelado,0
+870,5/23/2025,332,100,3,Efectivo,Cancelado,0
+871,5/16/2026,523,54,5,Tarjeta de Débito,Pendiente,0
+872,2/16/2026,782,72,3,Tarjeta de Crédito,Pendiente,0
+873,8/13/2025,455,25,1,Tarjeta de Crédito,Cancelado,0
+874,11/23/2025,644,80,6,Tarjeta de Crédito,Completado,0
+875,7/12/2025,237,31,7,Tarjeta de Crédito,Pendiente,0
+876,11/24/2025,578,47,9,Tarjeta de Débito,Pendiente,0
+877,12/31/2025,360,42,8,Transferencia,Cancelado,0
+878,4/27/2026,696,75,3,Efectivo,Pendiente,0
+879,6/18/2025,622,40,3,Tarjeta de Crédito,Completado,0
+880,1/16/2026,349,23,8,Transferencia,Cancelado,0
+881,8/14/2025,298,23,8,Tarjeta de Débito,Cancelado,0
+882,1/1/2026,732,95,7,Efectivo,Pendiente,0
+883,8/4/2025,951,32,5,Cheque,Completado,0
+884,2/25/2026,922,46,10,Tarjeta de Débito,Cancelado,0
+885,11/23/2025,240,67,2,Tarjeta de Débito,Cancelado,0
+886,8/30/2025,301,49,3,Efectivo,Cancelado,0
+887,1/21/2026,282,12,6,Tarjeta de Crédito,Pendiente,0
+888,9/17/2025,613,92,7,Efectivo,Completado,0
+889,10/30/2025,858,28,9,Tarjeta de Crédito,Completado,0
+890,9/24/2025,790,77,8,Cheque,Cancelado,0
+891,3/16/2026,280,90,8,Tarjeta de Crédito,Cancelado,0
+892,5/29/2025,881,47,9,Tarjeta de Débito,Pendiente,0
+893,7/23/2025,135,47,7,Tarjeta de Crédito,Pendiente,0
+894,11/5/2025,646,17,1,Transferencia,Pendiente,0
+895,10/1/2025,86,31,5,Cheque,Completado,0
+896,8/26/2025,470,7,5,Efectivo,Completado,0
+897,4/29/2026,755,91,1,Cheque,Completado,0
+898,7/31/2025,516,56,9,Efectivo,Pendiente,0
+899,9/14/2025,181,99,1,Tarjeta de Crédito,Completado,0
+900,12/22/2025,296,5,9,Cheque,Completado,0
+901,10/12/2025,311,86,2,Tarjeta de Crédito,Cancelado,0
+902,5/30/2025,874,81,1,Transferencia,Completado,0
+903,10/21/2025,198,65,3,Efectivo,Completado,0
+904,4/12/2026,625,27,9,Tarjeta de Débito,Cancelado,0
+905,10/14/2025,670,33,7,Tarjeta de Débito,Cancelado,0
+906,9/29/2025,885,36,10,Transferencia,Pendiente,0
+907,1/17/2026,521,27,3,Efectivo,Completado,0
+908,11/2/2025,838,63,3,Transferencia,Cancelado,0
+909,12/4/2025,995,82,4,Tarjeta de Débito,Completado,0
+910,5/5/2026,204,38,10,Tarjeta de Crédito,Completado,0
+911,10/5/2025,142,58,6,Efectivo,Pendiente,0
+912,11/13/2025,291,41,1,Transferencia,Completado,0
+913,1/26/2026,779,35,6,Efectivo,Cancelado,0
+914,2/25/2026,421,55,2,Transferencia,Completado,0
+915,12/25/2025,210,100,3,Cheque,Pendiente,0
+916,4/29/2026,612,43,8,Efectivo,Pendiente,0
+917,2/27/2026,596,94,8,Tarjeta de Débito,Pendiente,0
+918,7/12/2025,26,38,6,Tarjeta de Débito,Cancelado,0
+919,7/31/2025,411,97,2,Cheque,Pendiente,0
+920,2/24/2026,971,84,5,Cheque,Cancelado,0
+921,10/20/2025,563,50,6,Cheque,Completado,0
+922,2/27/2026,296,32,1,Tarjeta de Crédito,Cancelado,0
+923,10/9/2025,845,87,5,Tarjeta de Crédito,Pendiente,0
+924,8/7/2025,983,29,3,Cheque,Pendiente,0
+925,10/24/2025,529,23,6,Tarjeta de Débito,Completado,0
+926,6/18/2025,275,56,1,Transferencia,Pendiente,0
+927,12/17/2025,457,28,9,Tarjeta de Crédito,Completado,0
+928,4/1/2026,337,6,9,Transferencia,Pendiente,0
+929,3/6/2026,657,80,7,Tarjeta de Crédito,Cancelado,0
+930,2/15/2026,100,9,3,Cheque,Cancelado,0
+931,12/7/2025,634,80,10,Tarjeta de Débito,Cancelado,0
+932,1/26/2026,39,39,6,Efectivo,Completado,0
+933,10/5/2025,694,58,5,Transferencia,Pendiente,0
+934,1/10/2026,166,97,6,Efectivo,Pendiente,0
+935,5/8/2026,727,36,7,Tarjeta de Crédito,Cancelado,0
+936,4/17/2026,354,58,4,Efectivo,Pendiente,0
+937,10/20/2025,156,55,9,Tarjeta de Crédito,Pendiente,0
+938,3/16/2026,474,51,6,Tarjeta de Crédito,Completado,0
+939,12/17/2025,323,58,8,Efectivo,Cancelado,0
+940,2/26/2026,898,86,4,Tarjeta de Crédito,Completado,0
+941,6/29/2025,443,36,4,Tarjeta de Débito,Completado,0
+942,6/24/2025,225,25,1,Tarjeta de Crédito,Pendiente,0
+943,3/20/2026,508,16,3,Tarjeta de Débito,Pendiente,0
+944,9/16/2025,912,1,6,Tarjeta de Crédito,Cancelado,0
+945,10/14/2025,755,72,4,Transferencia,Cancelado,0
+946,8/13/2025,248,59,10,Tarjeta de Crédito,Pendiente,0
+947,3/17/2026,830,90,9,Efectivo,Pendiente,0
+948,5/7/2026,953,45,8,Transferencia,Cancelado,0
+949,5/23/2025,672,9,7,Tarjeta de Débito,Completado,0
+950,5/9/2026,254,21,4,Tarjeta de Crédito,Completado,0
+951,9/2/2025,894,59,7,Efectivo,Cancelado,0
+952,2/18/2026,613,46,8,Tarjeta de Débito,Completado,0
+953,9/26/2025,686,49,2,Tarjeta de Crédito,Cancelado,0
+954,1/10/2026,49,16,7,Efectivo,Pendiente,0
+955,12/7/2025,558,12,3,Cheque,Cancelado,0
+956,1/2/2026,168,96,2,Tarjeta de Débito,Pendiente,0
+957,4/14/2026,181,48,4,Transferencia,Pendiente,0
+958,11/11/2025,790,99,9,Efectivo,Completado,0
+959,12/3/2025,139,90,2,Tarjeta de Débito,Completado,0
+960,4/4/2026,58,3,5,Tarjeta de Débito,Completado,0
+961,5/11/2026,89,76,10,Transferencia,Pendiente,0
+962,6/2/2025,99,65,10,Tarjeta de Crédito,Cancelado,0
+963,3/14/2026,215,95,2,Tarjeta de Crédito,Cancelado,0
+964,4/29/2026,360,21,3,Cheque,Cancelado,0
+965,2/28/2026,777,37,6,Tarjeta de Débito,Completado,0
+966,4/7/2026,766,10,5,Tarjeta de Débito,Cancelado,0
+967,10/18/2025,769,78,5,Cheque,Cancelado,0
+968,10/15/2025,380,29,7,Efectivo,Pendiente,0
+969,12/21/2025,636,70,4,Transferencia,Pendiente,0
+970,6/13/2025,514,5,1,Efectivo,Pendiente,0
+971,6/18/2025,166,41,3,Cheque,Pendiente,0
+972,2/13/2026,385,81,10,Transferencia,Pendiente,0
+973,5/23/2025,370,62,6,Cheque,Completado,0
+974,8/16/2025,502,49,2,Tarjeta de Débito,Pendiente,0
+975,7/20/2025,675,92,4,Transferencia,Pendiente,0
+976,8/19/2025,878,62,3,Tarjeta de Débito,Cancelado,0
+977,10/26/2025,68,4,6,Transferencia,Completado,0
+978,2/14/2026,446,33,5,Cheque,Pendiente,0
+979,8/8/2025,272,94,4,Tarjeta de Crédito,Completado,0
+980,11/1/2025,103,70,1,Efectivo,Pendiente,0
+981,12/30/2025,315,40,7,Transferencia,Completado,0
+982,12/9/2025,850,65,8,Transferencia,Completado,0
+983,5/17/2026,872,52,5,Tarjeta de Crédito,Pendiente,0
+984,9/19/2025,323,16,9,Tarjeta de Débito,Pendiente,0
+985,3/3/2026,421,23,4,Tarjeta de Crédito,Cancelado,0
+986,7/26/2025,441,22,9,Tarjeta de Débito,Cancelado,0
+987,5/3/2026,875,98,10,Tarjeta de Débito,Completado,0
+988,6/24/2025,671,42,1,Transferencia,Pendiente,0
+989,4/25/2026,261,52,2,Efectivo,Cancelado,0
+990,10/27/2025,185,85,1,Tarjeta de Crédito,Completado,0
+991,6/24/2025,392,3,3,Efectivo,Completado,0
+992,12/6/2025,530,53,5,Transferencia,Completado,0
+993,5/3/2026,897,46,7,Efectivo,Pendiente,0
+994,9/3/2025,268,24,7,Tarjeta de Crédito,Pendiente,0
+995,12/30/2025,334,73,7,Cheque,Completado,0
+996,3/31/2026,965,6,8,Tarjeta de Débito,Cancelado,0
+997,11/18/2025,731,86,1,Tarjeta de Crédito,Cancelado,0
+998,10/5/2025,52,71,9,Cheque,Cancelado,0
+999,8/17/2025,758,35,3,Efectivo,Pendiente,0
+1000,2/5/2026,347,92,3,Cheque,Pendiente,0
