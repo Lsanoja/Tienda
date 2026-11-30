@@ -112,36 +112,43 @@ void BrandManager::searchBrandForId(int id) const {
 }
 
 // MODIFY BRAND 
-void BrandManager::modifyBrand(int id, const char* newName) {
+bool BrandManager::modifyBrand(int id, const char* newName) {
+    if (!newName || newName[0] == '\0')
+    {
+        return false;
+    }
+
     for (auto& brand : BrandList) {
         if (brand.getBrandId() == id) {
-            brand.setBrandName(newName);
-            cout << "Brand Updated" << endl;
-            return;
-        }
+                brand.setBrandName(newName);
+                cout << "Brand Updated" << endl;
+                return true;
+            }
     }
     cout << " Brand with the ID " << id << " was not found." << endl;
+    return false;
 }
 
 // DELETE BRAND
-void BrandManager::deleteBrand(int id) {
-    for (auto& brand : BrandList) {
+bool BrandManager::deleteBrand(int id) {
+        for (auto& brand : BrandList) {
         if (brand.getBrandId() == id) {
             brand.setBrandIsActive(false);
-            cout << "Brand Deleted" << endl;
-            return;
+            return true;
         }
     }
     cout << " Brand with the ID " << id << " was not found." << endl;
+    return false;
 }
 
-void BrandManager::showAllBrand() const
+/*void BrandManager::showAllBrand() const
 {
     for (const auto& Brand : BrandList)
     {
         Brand.showBrand();
     }
 }
+*/
 
 int BrandManager::GetNextId() const {
     if (BrandList.empty()) {
@@ -155,4 +162,8 @@ int BrandManager::GetNextId() const {
         }
     }
     return maxId + 1;
+}
+
+vector<Brand> BrandManager::showAllBrand() const {
+    return BrandList;
 }

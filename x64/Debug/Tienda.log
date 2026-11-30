@@ -1,3 +1,5 @@
-﻿  CustomerPriceManager.cpp
-C:\Users\Sanoja\Documents\Universidades\Jackson State University\Proyectos Personales\Tienda\CustomerPriceManager.cpp(97,28): error C2511: 'void CustomerPriceManager::addCustomerPrice(int,int,double,int,double,bool)': overloaded member function not found in 'CustomerPriceManager'
-C:\Users\Sanoja\Documents\Universidades\Jackson State University\Proyectos Personales\Tienda\CustomerPriceManager.h(9): message : see declaration of 'CustomerPriceManager'
+﻿  BrandManager.cpp
+  LINK : C:\Users\Sanoja\Documents\Universidades\Jackson State University\Proyectos Personales\Tienda\x64\Debug\Tienda.exe not found or not built by the last incremental link; performing full link
+  Tienda.vcxproj -> C:\Users\Sanoja\Documents\Universidades\Jackson State University\Proyectos Personales\Tienda\x64\Debug\Tienda.exe
+  C:\Users\Sanoja\Documents\Universidades\Jackson State University\Proyectos Personales\Tienda\BRAND.csv
+  1 File(s) copied

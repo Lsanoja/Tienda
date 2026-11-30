@@ -20,7 +20,7 @@ public:
   
     void searchCustomerPriceForId(int customerId) const;
 
-    void addCustomerPrice(int customerId, int productId, int price);
+    void addCustomerPrice(int customerId, int productId, double purchasePrice, int discountPercent, double customerPrice, bool isActive);
     //void showActiveCustomerPrice() const;
    // void showAllCustomerPrice() const;
 };

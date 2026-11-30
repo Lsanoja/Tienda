@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Tienda — Brands</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 2rem;
+            max-width: 800px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background: #f4f4f4;
+        }
+
+        form {
+            display: flex;
+            gap: 8px;
+            margin-top: 1rem;
+        }
+
+        button {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Módulo de Marcas (Brands)</h1>
+
+    <form id="brandForm">
+        <input type="text" id="brandName" placeholder="Nombre de la marca" required />
+        <input type="date" id="createdAt" required />
+        <button type="submit">Agregar marca</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Fecha</th>
+                <th>Activa</th>
+                <th>Accion</th>
+            </tr>
+        </thead>
+        <tbody id="brandsBody"></tbody>
+    </table>
+
+    <script>
+        async function loadBrands() {
+            const res = await fetch('/api/brands');
+            const brands = await res.json();
+            const tbody = document.getElementById('brandsBody');
+
+            tbody.innerHTML = brands.map(b => {
+                const safeName = String(b.name).replace(/'/g, "\\'");
+                return `
+              <tr>
+                <td>${b.id}</td>
+                <td>${b.name}</td>
+                <td>${b.created_at}</td>
+                <td>${b.active ? 'Sí' : 'No'}</td>
+                <td>
+                  <button type="button" onclick="editBrand(${b.id}, '${safeName}')">Editar</button>
+                  ${b.active ? `<button type="button" onclick="deactivateBrand(${b.id})">Desactivar</button>` : ''}
+                </td>
+              </tr>
+            `;
+            }).join('');
+        }
+
+
+
+        async function editBrand(id, currentName) {
+            const newName = prompt("Nuevo nombre para la marca:", currentName);
+            if (!newName || !newName.trim()) return;
+
+            const res = await fetch(`/api/brands/${id}`, {
+                method: 'PUT',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ name: newName.trim() })
+            });
+
+            if (res.ok) {
+                loadBrands();
+            } else {
+                alert("No se pudo actualizar la marca.");
+            }
+        }
+
+        async function deactivateBrand(id) {
+            const res = await fetch(`/api/brands/${id}/deactivate`, {
+                method: 'PATCH'
+            });
+
+            if (res.ok) {
+                loadBrands();
+            } else {
+                alert("No se pudo desactivar la marca.");
+            }
+        }
+
+        document.getElementById('brandForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const name = document.getElementById('brandName').value.trim();
+            const created_at = document.getElementById('createdAt').value;
+            await fetch('/api/brands', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ name, created_at })
+            });
+            document.getElementById('brandName').value = '';
+            loadBrands();
+        });
+
+        loadBrands();
+    </script>
+</body>
+</html>

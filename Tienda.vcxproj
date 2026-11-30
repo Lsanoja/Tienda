@@ -19,6 +19,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="api_main.cpp" />
     <ClCompile Include="CategoryManager.cpp" />
     <ClCompile Include="Customer.cpp" />
     <ClCompile Include="CustomerManager.cpp" />
@@ -42,7 +43,6 @@
     <ClCompile Include="Worker.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="Tienda.cpp" />
     <ClCompile Include="WorkerManager.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
     </ClCompile>
@@ -59,6 +59,7 @@
     <ClInclude Include="Employee.h" />
     <ClInclude Include="EmployeeManager.h" />
     <ClInclude Include="CategoryManager.h" />
+    <ClInclude Include="httplib.h" />
     <ClInclude Include="ProductManager.h" />
     <ClInclude Include="MenuController.h" />
     <ClInclude Include="Stock.h" />
