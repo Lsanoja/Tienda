@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -41,8 +42,11 @@
     <h1>Módulo de Marcas (Brands)</h1>
 
     <form id="brandForm">
-        <input type="text" id="brandName" placeholder="Nombre de la marca" required />
+        <input type="text" id="brandName"
+               placeholder="Nombre de la marca" required />
+
         <input type="date" id="createdAt" required />
+
         <button type="submit">Agregar marca</button>
     </form>
 
@@ -56,77 +60,191 @@
                 <th>Accion</th>
             </tr>
         </thead>
+
         <tbody id="brandsBody"></tbody>
     </table>
 
     <script>
-        async function loadBrands() {
-            const res = await fetch('/api/brands');
-            const brands = await res.json();
-            const tbody = document.getElementById('brandsBody');
 
-            tbody.innerHTML = brands.map(b => {
-                const safeName = String(b.name).replace(/'/g, "\\'");
-                return `
-              <tr>
-                <td>${b.id}</td>
-                <td>${b.name}</td>
-                <td>${b.created_at}</td>
-                <td>${b.active ? 'Sí' : 'No'}</td>
-                <td>
-                  <button type="button" onclick="editBrand(${b.id}, '${safeName}')">Editar</button>
-                  ${b.active ? `<button type="button" onclick="deactivateBrand(${b.id})">Desactivar</button>` : ''}
-                </td>
-              </tr>
-            `;
-            }).join('');
+        // LOAD BRANDS
+        async function loadBrands() {
+            try {
+                const res = await fetch('/api/brands');
+
+                if (!res.ok) {
+                    throw new Error("Error loading brands");
+                }
+
+                const brands = await res.json();
+                const tbody = document.getElementById('brandsBody');
+
+                tbody.innerHTML = '';
+
+                brands.forEach(b => {
+
+                    const row = document.createElement('tr');
+
+                    const idCell = document.createElement('td');
+                    idCell.textContent = b.id;
+
+                    const nameCell = document.createElement('td');
+                    nameCell.textContent = b.name;
+
+                    const dateCell = document.createElement('td');
+                    dateCell.textContent = b.created_at;
+
+                    const activeCell = document.createElement('td');
+                    activeCell.textContent = b.active ? 'Sí' : 'No';
+
+                    const actionCell = document.createElement('td');
+
+                    // EDIT BUTTON
+                    const editButton = document.createElement('button');
+                    editButton.type = 'button';
+                    editButton.textContent = 'Editar';
+
+                    editButton.dataset.action = 'edit';
+                    editButton.dataset.brandId = b.id;
+
+                    actionCell.appendChild(editButton);
+
+                    // DEACTIVATE BUTTON
+                    if (b.active) {
+                        const deactivateButton = document.createElement('button');
+
+                        deactivateButton.type = 'button';
+                        deactivateButton.textContent = 'Desactivar';
+
+                        deactivateButton.dataset.action = 'deactivate';
+                        deactivateButton.dataset.brandId = b.id;
+
+                        actionCell.appendChild(deactivateButton);
+                    }
+
+                    row.appendChild(idCell);
+                    row.appendChild(nameCell);
+                    row.appendChild(dateCell);
+                    row.appendChild(activeCell);
+                    row.appendChild(actionCell);
+
+                    tbody.appendChild(row);
+                });
+
+            } catch (error) {
+                console.error(error);
+                alert("No se pudieron cargar las marcas.");
+            }
         }
 
 
-
+        // EDIT BRAND
         async function editBrand(id, currentName) {
+
             const newName = prompt("Nuevo nombre para la marca:", currentName);
+
             if (!newName || !newName.trim()) return;
 
-            const res = await fetch(`/api/brands/${id}`, {
-                method: 'PUT',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ name: newName.trim() })
-            });
+            try {
+                const res = await fetch(`/api/brands/${id}`, {
+                    method: 'PUT',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ name: newName.trim() })
+                });
 
-            if (res.ok) {
-                loadBrands();
-            } else {
+                if (!res.ok) {
+                    throw new Error("Error updating brand");
+                }
+
+                await loadBrands();
+
+            } catch (error) {
+                console.error(error);
                 alert("No se pudo actualizar la marca.");
             }
         }
 
-        async function deactivateBrand(id) {
-            const res = await fetch(`/api/brands/${id}/deactivate`, {
-                method: 'PATCH'
-            });
 
-            if (res.ok) {
-                loadBrands();
-            } else {
+        // DEACTIVATE BRAND
+        async function deactivateBrand(id) {
+
+            try {
+                const res = await fetch(`/api/brands/${id}/deactivate`, {
+                    method: 'PATCH'
+                });
+
+                if (!res.ok) {
+                    throw new Error("Error deactivating brand");
+                }
+
+                await loadBrands();
+
+            } catch (error) {
+                console.error(error);
                 alert("No se pudo desactivar la marca.");
             }
         }
 
-        document.getElementById('brandForm').addEventListener('submit', async (e) => {
-            e.preventDefault();
-            const name = document.getElementById('brandName').value.trim();
-            const created_at = document.getElementById('createdAt').value;
-            await fetch('/api/brands', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ name, created_at })
-            });
-            document.getElementById('brandName').value = '';
-            loadBrands();
+
+        // EVENT DELEGATION USING DATA ATTRIBUTES
+        document.getElementById('brandsBody').addEventListener('click', (e) => {
+
+            const button = e.target.closest('button[data-action]');
+
+            if (!button) return;
+
+            const id = Number(button.dataset.brandId);
+            const action = button.dataset.action;
+
+            if (action === 'edit') {
+
+                const row = button.closest('tr');
+                const currentName = row.cells[1].textContent;
+
+                editBrand(id, currentName);
+
+            } else if (action === 'deactivate') {
+
+                deactivateBrand(id);
+            }
         });
 
+
+        // CREATE BRAND
+        document.getElementById('brandForm').addEventListener('submit', async (e) => {
+
+            e.preventDefault();
+
+            const name = document.getElementById('brandName').value.trim();
+            const created_at = document.getElementById('createdAt').value;
+
+            try {
+                const res = await fetch('/api/brands', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ name, created_at })
+                });
+
+                // CHECK HTTP RESPONSE
+                if (!res.ok) {
+                    const errorMessage = await res.text();
+                    throw new Error(errorMessage || "Error creating brand");
+                }
+
+                document.getElementById('brandName').value = '';
+                document.getElementById('createdAt').value = '';
+
+                await loadBrands();
+
+            } catch (error) {
+                console.error(error);
+                alert("No se pudo crear la marca: " + error.message);
+            }
+        });
+
+
+        // INITIAL LOAD
         loadBrands();
+
     </script>
 </body>
 </html>

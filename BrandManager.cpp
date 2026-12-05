@@ -30,11 +30,12 @@ void BrandManager::loadBrandFromCSV() {
 
         if (!idStr.empty()) {
             int id = stoi(idStr);
-            bool activo = (activeStr == "true" || activeStr == "1");
+            
 
-            if (!activeStr.empty() && (activeStr.back() == '\r' || activeStr.back() == '\n')) {
+            while (!activeStr.empty() && (activeStr.back() == '\r' || activeStr.back() == '\n')) {
                 activeStr.pop_back();
             }
+            bool activo = (activeStr == "true" || activeStr == "1");
 
             Brand tempBrand(id, name.c_str(), date.c_str(), activo);
             BrandList.push_back(tempBrand);

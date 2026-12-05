@@ -1,24 +1,45 @@
+#pragma once
 #ifndef PRODUCTMANAGER_H
 #define PRODUCTMANAGER_H 
 
 #include "Product.h"
+#include <string>
+#include <vector>
+
 
 class ProductManager {
 private:
-    char _fileName[100];
+    std:: string _fileName;
+    std::vector<Product> productList;
 
 public:
 
+    explicit ProductManager(const std::string& fileName = "Product.csv" );
 
-    void addProduct(const Product& product);
-    void deleteProduct(int id);
-    void loadFromCSV();
-    void modifyProduct(int id, const char* newName);
-    void saveChangesToCSV();
-    void searchProductForId(int id) const;
-    void showAllProducts() const;
-    void showProductsActive() const;
-};
+    bool loadFromCSV();
+    bool saveChangesToCSV() const;
 
 
-#endif
+    
+    
+    bool addProduct(const Product product);
+    bool modifyProduct(int id, const char* newName);
+    bool deleteProduct(int id); // logic delete
+
+    const std::vector<Product>& getAllProduct() const;
+    const Product* searchProductById(int id) const;
+
+    int getNextId() const;
+   
+    
+    //void loadFromCSV();
+    //void saveChangesToCSV();
+    //void searchProductForId(int id) const;
+    //void showAllProducts() const;
+    //void showProductsActive() const;
+
+    //bool modifyProduct(int id, const char* newName);
+ };
+
+#endif //PRODUCTMANAGER_H
+
